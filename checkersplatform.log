@@ -1,0 +1,2024 @@
+2022-05-10 11:41:51.485232 log new session created
+2022-05-10 11:42:03.981026 log log closed correctly
+2022-05-10 13:01:43.938496 log new session created
+2022-05-10 13:01:53.039192 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-05-10 13:02:07.626256 log log closed correctly
+2022-05-10 13:02:40.728318 log new session created
+2022-05-10 13:02:47.533234 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-05-10 13:02:57.564150 log log closed correctly
+2022-05-10 13:18:29.820137 log new session created
+2022-05-10 13:18:44.943600 log new session created
+2022-05-10 13:18:53.628056 load_game_rules tn_directs -['9'] : value out of range
+2022-05-10 13:18:53.628265 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-05-10 13:22:11.624851 log log closed correctly
+2022-05-10 18:02:57.860385 log new session created
+2022-05-10 18:03:08.386705 load_game_rules tn_directs -['9'] : value out of range
+2022-05-10 18:03:08.386918 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-05-10 18:03:36.080479 log new session created
+2022-05-10 18:03:42.215167 load_game_rules tn_directs -['9'] : value out of range
+2022-05-10 18:03:42.215380 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-05-10 18:04:24.579857 log new session created
+2022-05-10 18:04:33.182776 load_game_rules tn_directs -['9'] : value out of range
+2022-05-10 18:04:33.182944 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-05-10 18:04:59.910414 log log closed correctly
+2022-05-10 18:05:05.191764 log new session created
+2022-05-10 18:05:10.834364 load_game_rules tn_directs -['9'] : value out of range
+2022-05-10 18:05:10.834571 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-05-10 18:06:32.083227 log new session created
+2022-05-10 18:06:37.263523 load_game_rules tn_directs -['9'] : value out of range
+2022-05-10 18:06:37.263727 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-05-10 18:07:49.205938 log log closed correctly
+2022-05-10 18:22:11.874826 log new session created
+2022-05-10 18:22:19.034767 load_game_rules tn_directs -['9'] : value out of range
+2022-05-10 18:22:19.034976 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-05-10 18:23:12.914995 log log closed correctly
+2022-05-10 18:24:30.770355 log new session created
+2022-05-10 18:24:38.227628 load_game_rules tn_directs -['9'] : value out of range
+2022-05-10 18:24:38.227837 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-05-10 18:28:51.106287 log new session created
+2022-05-10 18:28:59.369281 load_game_rules tn_directs -['9'] : value out of range
+2022-05-10 18:28:59.369493 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-05-10 18:29:55.900941 log new session created
+2022-05-10 18:30:02.944106 load_game_rules tn_directs -['9'] : value out of range
+2022-05-10 18:30:02.944322 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-05-10 18:31:51.312246 load_game_rules tn_directs -['9'] : value out of range
+2022-05-10 18:31:51.312445 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-05-10 18:31:52.813122 log log closed correctly
+2022-05-10 18:35:14.218569 log new session created
+2022-05-10 18:35:19.139507 log log closed correctly
+2022-05-10 18:35:47.462378 log new session created
+2022-05-10 18:35:55.468187 load_game_rules tn_directs -['9'] : value out of range
+2022-05-10 18:35:55.468399 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-05-10 18:36:11.062941 log log closed correctly
+2022-05-10 18:38:00.898453 log new session created
+2022-05-10 18:38:33.389615 log log closed correctly
+2022-05-10 18:39:03.609309 log new session created
+2022-05-10 18:39:10.587220 load_game_rules tn_directs -['9'] : value out of range
+2022-05-10 18:39:10.587438 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-05-10 18:39:36.844350 log log closed correctly
+2022-05-10 18:40:25.453767 log new session created
+2022-05-10 18:40:31.449802 load_game_rules tn_directs -['9'] : value out of range
+2022-05-10 18:40:31.450008 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-05-10 18:40:56.061088 log log closed correctly
+2022-05-10 18:42:30.104657 log new session created
+2022-05-10 18:42:36.652070 load_game_rules tn_directs -['9'] : value out of range
+2022-05-10 18:42:36.652276 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-05-10 18:42:46.287251 log log closed correctly
+2022-05-10 18:43:36.919786 log new session created
+2022-05-10 18:43:59.539820 log log closed correctly
+2022-05-10 18:48:21.798913 log new session created
+2022-05-10 18:48:28.885727 load_game_rules tn_directs -['9'] : value out of range
+2022-05-10 18:48:28.885900 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-05-10 18:48:49.143655 log log closed correctly
+2022-05-10 18:58:52.522293 log new session created
+2022-05-10 18:59:10.135899 log log closed correctly
+2022-05-10 19:00:24.973366 log new session created
+2022-05-10 19:00:31.962629 load_game_rules tn_directs -['9'] : value out of range
+2022-05-10 19:00:31.962835 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-05-10 19:00:49.373475 log log closed correctly
+2022-05-10 19:25:07.439826 log new session created
+2022-05-10 19:26:40.492900 log log closed correctly
+2022-05-30 12:46:44.746235 log new session created
+2022-05-30 12:47:08.574019 log new session created
+2022-05-30 12:47:37.418759 load_game_rules tn_directs -['9'] : value out of range
+2022-05-30 12:47:37.418981 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-05-30 12:47:43.176682 log log closed correctly
+2022-05-30 12:59:36.040563 log new session created
+2022-05-30 13:00:25.496793 log log closed correctly
+2022-05-30 17:30:52.547938 log new session created
+2022-05-30 17:32:44.334471 log log closed correctly
+2022-05-30 17:32:53.021636 log new session created
+2022-05-30 17:32:59.479174 load_game_rules tn_prior : no-numbers found
+2022-05-30 17:35:32.010435 log log closed correctly
+2022-05-30 17:35:41.013164 log new session created
+2022-05-30 17:35:47.512803 load_game_rules tn_prior : no-numbers found
+2022-05-30 17:36:19.392090 log log closed correctly
+2022-05-30 17:38:20.102161 log new session created
+2022-05-30 17:38:26.570231 load_game_rules tn_prior : no-numbers found
+2022-05-30 17:39:30.599323 log log closed correctly
+2022-05-30 17:39:34.993669 log new session created
+2022-05-30 17:41:14.489702 log new session created
+2022-05-30 17:42:15.169924 log log closed correctly
+2022-05-30 17:43:40.677005 log new session created
+2022-05-30 17:43:54.927369 log log closed correctly
+2022-05-30 18:07:27.963291 log new session created
+2022-05-30 18:08:32.327136 log new session created
+2022-05-30 18:10:03.687328 log log closed correctly
+2022-05-30 18:10:07.999801 log new session created
+2022-05-30 18:10:42.260445 log new session created
+2022-05-30 18:11:26.696238 log new session created
+2022-05-30 18:14:22.619172 log new session created
+2022-05-30 18:14:50.290342 log new session created
+2022-05-30 18:15:34.130549 log new session created
+2022-05-30 18:16:57.204590 log log closed correctly
+2022-05-30 18:17:02.388507 log new session created
+2022-05-30 18:30:47.318120 log new session created
+2022-05-30 19:05:39.549213 log new session created
+2022-05-30 19:08:25.495745 log new session created
+2022-05-30 19:09:33.563047 log log closed correctly
+2022-05-30 19:11:27.309573 log new session created
+2022-05-30 19:11:46.800091 log log closed correctly
+2022-05-30 19:11:50.307479 log new session created
+2022-05-30 19:12:21.066265 log log closed correctly
+2022-05-30 19:24:06.148825 log new session created
+2022-05-30 19:24:12.886328 load_game_rules tn_directs -['9'] : value out of range
+2022-05-30 19:24:12.886537 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-05-30 19:25:14.563867 log log closed correctly
+2022-05-30 19:39:52.257390 log new session created
+2022-05-30 19:40:10.858897 log log closed correctly
+2022-05-31 11:03:39.318061 log new session created
+2022-05-31 11:04:13.149567 log log closed correctly
+2022-05-31 11:04:23.350441 log new session created
+2022-05-31 11:05:01.028973 log log closed correctly
+2022-05-31 12:57:41.335673 log new session created
+2022-05-31 12:58:58.919618 log log closed correctly
+2022-05-31 13:10:30.976971 log new session created
+2022-05-31 13:10:37.745742 load_game_rules tn_directs -['9'] : value out of range
+2022-05-31 13:10:37.745980 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-05-31 13:11:59.504651 log log closed correctly
+2022-05-31 13:15:47.990628 log new session created
+2022-05-31 13:16:26.776446 load_game_rules tn_directs -['9'] : value out of range
+2022-05-31 13:16:26.776659 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-05-31 13:16:34.118198 log new session created
+2022-05-31 13:16:41.283813 load_game_rules tn_directs -['9'] : value out of range
+2022-05-31 13:16:41.284022 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-05-31 13:17:12.962464 log new session created
+2022-05-31 13:17:19.065566 load_game_rules tn_directs -['9'] : value out of range
+2022-05-31 13:17:19.065778 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-05-31 13:45:00.741993 log new session created
+2022-05-31 13:45:13.352613 log log closed correctly
+2022-05-31 13:45:44.173041 log new session created
+2022-05-31 13:47:13.936827 log new session created
+2022-05-31 13:48:59.385112 log new session created
+2022-05-31 13:50:00.250193 log new session created
+2022-05-31 13:50:44.156951 log new session created
+2022-05-31 13:52:03.944373 log new session created
+2022-05-31 13:54:06.504139 log new session created
+2022-05-31 13:54:36.596978 log new session created
+2022-05-31 13:55:26.927292 log new session created
+2022-05-31 14:04:03.006582 log new session created
+2022-05-31 14:05:14.622535 log new session created
+2022-05-31 14:05:53.960284 log new session created
+2022-05-31 14:06:39.472332 log new session created
+2022-05-31 14:07:16.251196 log new session created
+2022-05-31 14:08:00.533400 log log closed correctly
+2022-05-31 14:09:16.769433 log new session created
+2022-05-31 14:09:53.789087 log log closed correctly
+2022-06-02 17:30:55.487153 log new session created
+2022-06-02 17:31:34.812389 log new session created
+2022-06-02 17:32:04.723508 log log closed correctly
+2022-06-02 17:38:34.304307 log new session created
+2022-06-02 17:42:14.488011 log new session created
+2022-06-02 17:42:28.395287 log log closed correctly
+2022-06-02 17:48:58.706530 log new session created
+2022-06-02 17:49:37.307349 log log closed correctly
+2022-06-02 18:02:25.490598 log new session created
+2022-06-02 18:02:44.892130 log new session created
+2022-06-02 18:02:49.090105 log log closed correctly
+2022-06-02 18:02:57.573367 log new session created
+2022-06-02 18:03:07.612703 log log closed correctly
+2022-06-02 18:06:53.713080 log new session created
+2022-06-02 18:07:13.666708 log new session created
+2022-06-02 18:07:39.686776 log log closed correctly
+2022-06-02 18:08:10.018265 log new session created
+2022-06-02 18:08:58.961058 log new session created
+2022-06-02 18:09:15.300367 log new session created
+2022-06-02 18:09:39.265724 log log closed correctly
+2022-06-02 18:14:02.026175 log new session created
+2022-06-02 18:14:28.784947 log new session created
+2022-06-02 18:14:40.089411 log new session created
+2022-06-02 18:16:33.633284 log log closed correctly
+2022-06-02 18:25:27.402135 log new session created
+2022-06-02 18:26:07.723873 log log closed correctly
+2022-06-02 18:32:50.615024 log new session created
+2022-06-02 18:32:57.758582 log log closed correctly
+2022-06-02 18:40:40.488832 log new session created
+2022-06-02 18:40:58.059321 log log closed correctly
+2022-06-02 18:41:01.557420 log new session created
+2022-06-02 18:41:26.774052 log log closed correctly
+2022-06-02 18:41:35.358316 log new session created
+2022-06-02 18:41:51.587451 log new session created
+2022-06-02 18:42:11.761276 log log closed correctly
+2022-06-02 18:42:16.013830 log new session created
+2022-06-02 18:42:35.256241 log log closed correctly
+2022-06-02 18:42:38.636177 log new session created
+2022-06-02 18:42:48.051283 log log closed correctly
+2022-06-05 17:22:51.129030 log new session created
+2022-06-05 17:22:59.863108 log log closed correctly
+2022-06-05 17:31:32.269713 log new session created
+2022-06-05 17:31:48.598264 log log closed correctly
+2022-06-05 17:42:13.995447 log new session created
+2022-06-05 17:42:41.693980 log log closed correctly
+2022-06-05 17:42:44.827066 log new session created
+2022-06-05 17:43:30.488837 log new session created
+2022-06-05 17:43:38.008318 log log closed correctly
+2022-06-05 17:44:08.394989 log new session created
+2022-06-05 17:46:52.697982 log new session created
+2022-06-05 17:47:42.111268 log new session created
+2022-06-05 17:48:19.415008 log new session created
+2022-06-05 18:14:11.055928 log new session created
+2022-06-05 18:14:19.434835 log log closed correctly
+2022-06-05 18:14:38.837877 log new session created
+2022-06-05 18:14:46.020830 log log closed correctly
+2022-06-05 18:34:03.169527 log new session created
+2022-06-05 18:34:16.848988 log log closed correctly
+2022-06-05 18:36:42.541697 log new session created
+2022-06-05 18:37:08.724752 log log closed correctly
+2022-06-05 18:53:23.735830 log new session created
+2022-06-05 19:06:51.993908 log log closed correctly
+2022-06-06 15:17:31.688619 log new session created
+2022-06-06 15:17:45.132428 log log closed correctly
+2022-06-06 15:36:58.436078 log new session created
+2022-06-06 15:37:17.289723 log log closed correctly
+2022-06-06 15:37:38.143750 log new session created
+2022-06-06 15:37:50.275568 log new session created
+2022-06-06 15:37:55.964271 log log closed correctly
+2022-06-06 15:38:57.951924 log new session created
+2022-06-06 15:39:08.617293 log log closed correctly
+2022-06-06 15:39:56.259505 log new session created
+2022-06-06 15:41:27.710185 log log closed correctly
+2022-06-06 15:41:32.270249 log new session created
+2022-06-06 15:41:55.027227 log log closed correctly
+2022-06-06 15:42:14.363115 log new session created
+2022-06-06 15:42:22.086816 log log closed correctly
+2022-06-07 14:16:05.479456 log new session created
+2022-06-07 14:16:55.364252 log log closed correctly
+2022-06-07 19:16:46.176326 log new session created
+2022-06-07 19:19:13.810838 log new session created
+2022-06-07 19:20:57.089047 log new session created
+2022-06-07 19:25:40.010195 log log closed correctly
+2022-06-07 19:36:30.154079 log new session created
+2022-06-07 19:37:36.090010 log new session created
+2022-06-07 19:37:45.362359 log log closed correctly
+2022-06-07 19:44:06.498935 log new session created
+2022-06-07 19:45:39.311084 log log closed correctly
+2022-06-07 19:46:32.007414 log new session created
+2022-06-07 19:46:41.662225 log log closed correctly
+2022-06-07 19:49:12.638809 log new session created
+2022-06-07 19:49:21.956090 log log closed correctly
+2022-06-07 19:51:36.510602 log new session created
+2022-06-07 19:51:44.464947 log log closed correctly
+2022-06-07 19:51:52.704277 log new session created
+2022-06-07 19:52:00.339976 log log closed correctly
+2022-06-07 19:53:03.044285 log new session created
+2022-06-07 19:53:19.002304 log new session created
+2022-06-07 19:53:27.745305 log log closed correctly
+2022-06-07 19:54:22.815537 log new session created
+2022-06-07 19:54:29.198201 log log closed correctly
+2022-06-07 19:56:27.496983 log new session created
+2022-06-07 19:56:55.992169 log log closed correctly
+2022-06-07 19:58:19.545710 log new session created
+2022-06-07 19:58:55.564050 log log closed correctly
+2022-06-07 20:00:11.225453 log new session created
+2022-06-07 20:02:21.202043 log new session created
+2022-06-07 20:03:51.722569 log new session created
+2022-06-07 20:04:27.723734 log log closed correctly
+2022-06-07 20:07:05.418013 log new session created
+2022-06-07 20:07:19.063664 log log closed correctly
+2022-06-07 20:09:37.299072 log new session created
+2022-06-07 20:10:04.374477 log new session created
+2022-06-07 20:12:39.299031 log new session created
+2022-06-07 20:12:45.273217 log log closed correctly
+2022-06-07 20:13:50.210959 log new session created
+2022-06-07 20:14:05.100272 log new session created
+2022-06-07 20:15:47.631245 log new session created
+2022-06-07 20:18:45.497477 log log closed correctly
+2022-06-07 20:19:05.581350 log new session created
+2022-06-07 20:19:11.800979 log log closed correctly
+2022-06-07 20:21:36.926419 log new session created
+2022-06-07 20:24:31.736155 log new session created
+2022-06-07 20:25:57.212836 log new session created
+2022-06-07 20:27:50.559009 log new session created
+2022-06-07 20:27:59.921810 log log closed correctly
+2022-06-07 21:04:42.622047 log new session created
+2022-06-07 21:06:37.732613 log new session created
+2022-06-07 21:07:35.403715 log new session created
+2022-06-07 21:09:54.672608 log new session created
+2022-06-07 21:10:19.706557 log log closed correctly
+2022-06-07 21:10:23.456641 log new session created
+2022-06-07 21:11:17.418929 log log closed correctly
+2022-06-07 21:11:24.672761 log new session created
+2022-06-07 21:12:13.745639 log log closed correctly
+2022-06-07 21:12:17.675946 log new session created
+2022-06-07 21:13:22.568837 log log closed correctly
+2022-06-07 21:13:26.264728 log new session created
+2022-06-07 21:14:34.599899 log log closed correctly
+2022-06-07 21:14:38.499801 log new session created
+2022-06-07 21:17:00.842228 log new session created
+2022-06-07 21:17:39.917441 log new session created
+2022-06-07 21:18:43.737571 log new session created
+2022-06-07 21:18:49.869017 log log closed correctly
+2022-06-07 21:19:38.298697 log new session created
+2022-06-07 21:20:19.094146 log log closed correctly
+2022-06-07 21:20:22.614724 log new session created
+2022-06-07 21:21:27.015331 log new session created
+2022-06-07 21:22:08.668792 log log closed correctly
+2022-06-07 21:23:13.029468 log new session created
+2022-06-07 21:23:23.277800 log log closed correctly
+2022-06-07 21:24:17.760441 log new session created
+2022-06-07 21:25:06.727778 log log closed correctly
+2022-06-07 21:25:13.856314 log new session created
+2022-06-07 21:26:21.591983 log new session created
+2022-06-07 21:26:27.212787 log log closed correctly
+2022-06-07 21:30:14.157887 log new session created
+2022-06-07 21:30:29.540075 log log closed correctly
+2022-06-07 21:33:11.682297 log new session created
+2022-06-07 21:33:22.660961 log log closed correctly
+2022-06-07 21:34:10.785767 log new session created
+2022-06-07 21:34:40.663459 log new session created
+2022-06-07 21:34:54.969276 log new session created
+2022-06-07 21:41:41.239020 log log closed correctly
+2022-06-07 21:41:48.931406 log new session created
+2022-06-07 21:42:32.465671 log new session created
+2022-06-07 21:45:03.310661 log new session created
+2022-06-07 21:45:15.051452 log log closed correctly
+2022-06-07 21:47:59.545720 log new session created
+2022-06-07 21:48:07.449734 log log closed correctly
+2022-06-07 21:48:17.832754 log new session created
+2022-06-07 21:49:34.219509 log new session created
+2022-06-07 21:49:45.375678 log log closed correctly
+2022-06-07 21:51:11.623857 log new session created
+2022-06-07 21:52:37.775407 log new session created
+2022-06-07 21:52:44.549058 log log closed correctly
+2022-06-07 21:59:01.035669 log new session created
+2022-06-07 21:59:16.394749 log log closed correctly
+2022-06-08 12:19:27.900527 log new session created
+2022-06-08 12:19:41.733628 log log closed correctly
+2022-06-08 12:20:32.523543 log new session created
+2022-06-08 12:20:46.190940 log log closed correctly
+2022-06-08 12:32:07.034514 log new session created
+2022-06-08 12:33:04.111578 log new session created
+2022-06-08 12:33:59.106397 log log closed correctly
+2022-06-08 12:34:03.027881 log new session created
+2022-06-08 12:34:15.820125 log log closed correctly
+2022-06-08 12:34:26.189931 log new session created
+2022-06-08 12:34:36.757996 log log closed correctly
+2022-06-08 12:35:50.615473 log new session created
+2022-06-08 12:36:17.807291 log log closed correctly
+2022-06-08 12:36:30.685068 log new session created
+2022-06-08 12:36:49.624037 log log closed correctly
+2022-06-08 12:38:01.514628 log new session created
+2022-06-08 12:38:08.513154 log log closed correctly
+2022-06-08 13:55:45.100773 log new session created
+2022-06-08 13:55:56.348307 log log closed correctly
+2022-06-08 13:56:31.004160 log new session created
+2022-06-08 13:56:39.617291 log log closed correctly
+2022-06-08 13:57:04.022635 log new session created
+2022-06-08 13:58:20.238846 log log closed correctly
+2022-06-08 13:58:24.293174 log new session created
+2022-06-08 13:58:51.562731 log log closed correctly
+2022-06-08 14:11:01.562885 log new session created
+2022-06-08 14:11:20.151413 log log closed correctly
+2022-06-08 14:11:41.003937 log new session created
+2022-06-08 14:12:03.184742 log log closed correctly
+2022-06-08 14:16:06.755873 log new session created
+2022-06-08 14:16:38.728770 log log closed correctly
+2022-06-08 14:17:52.840731 log new session created
+2022-06-08 14:18:19.160237 log log closed correctly
+2022-06-08 14:18:23.085293 log new session created
+2022-06-08 14:18:50.627049 log log closed correctly
+2022-06-08 14:19:35.458421 log new session created
+2022-06-08 14:20:19.397721 log log closed correctly
+2022-06-08 14:24:05.632112 log new session created
+2022-06-08 14:24:23.505208 log log closed correctly
+2022-06-08 14:57:51.350840 log new session created
+2022-06-08 14:58:06.510665 log log closed correctly
+2022-06-08 20:58:05.695591 log new session created
+2022-06-08 20:58:58.529190 log log closed correctly
+2022-06-08 20:59:06.919733 log new session created
+2022-06-08 20:59:18.621520 log new session created
+2022-06-08 20:59:52.078209 log log closed correctly
+2022-06-08 20:59:55.990462 log new session created
+2022-06-08 21:03:54.439162 log log closed correctly
+2022-06-08 21:03:58.279063 log new session created
+2022-06-08 21:04:02.424606 log log closed correctly
+2022-06-16 22:11:46.589048 log new session created
+2022-06-16 22:12:16.403243 load_game_rules colored_cell: no-numbers found
+2022-06-16 22:12:16.404149 load_game_rules tn_directs -['9'] : value out of range
+2022-06-16 22:12:16.404346 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-16 22:13:56.829866 log log closed correctly
+2022-06-16 22:14:07.500159 log new session created
+2022-06-16 22:14:19.247921 load_game_rules colored_cell: no-numbers found
+2022-06-16 22:14:19.248828 load_game_rules tn_directs -['9'] : value out of range
+2022-06-16 22:14:19.249027 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-16 22:14:45.070699 log log closed correctly
+2022-06-16 22:14:48.250286 log new session created
+2022-06-16 22:15:08.431388 load_game_rules colored_cell: no-numbers found
+2022-06-16 22:15:08.432296 load_game_rules tn_directs -['9'] : value out of range
+2022-06-16 22:15:08.432506 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-16 22:17:02.440073 log new session created
+2022-06-16 22:17:11.231221 load_game_rules colored_cell: no-numbers found
+2022-06-16 22:17:11.232273 load_game_rules tn_directs -['9'] : value out of range
+2022-06-16 22:17:11.232473 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-16 22:18:04.867252 log log closed correctly
+2022-06-16 22:18:09.620099 log new session created
+2022-06-16 22:18:16.810050 load_game_rules tn_directs -['9'] : value out of range
+2022-06-16 22:18:16.810262 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-16 22:24:49.414249 log log closed correctly
+2022-06-16 22:25:37.233956 log new session created
+2022-06-16 22:25:45.809341 load_game_rules tn_directs -['9'] : value out of range
+2022-06-16 22:25:45.809555 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-16 22:35:14.611399 log log closed correctly
+2022-06-16 22:35:25.207220 log new session created
+2022-06-16 22:38:42.037313 log new session created
+2022-06-16 22:38:50.078571 load_game_rules tn_directs -['9'] : value out of range
+2022-06-16 22:38:50.078790 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-16 22:41:30.157212 log log closed correctly
+2022-06-16 22:41:57.945863 log new session created
+2022-06-16 22:42:04.752917 log log closed correctly
+2022-06-16 22:42:23.900193 log new session created
+2022-06-16 22:42:31.015379 load_game_rules tn_directs -['9'] : value out of range
+2022-06-16 22:42:31.015588 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-16 22:43:34.221667 log new session created
+2022-06-16 22:43:40.544693 load_game_rules tn_directs -['9'] : value out of range
+2022-06-16 22:43:40.544903 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-16 22:46:34.927614 log new session created
+2022-06-16 22:46:41.317972 load_game_rules tn_directs -['9'] : value out of range
+2022-06-16 22:46:41.318336 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-16 23:03:12.123694 log log closed correctly
+2022-06-16 23:03:16.297588 log new session created
+2022-06-16 23:03:50.307538 log new session created
+2022-06-16 23:04:08.962169 log new session created
+2022-06-16 23:04:15.785560 load_game_rules tn_directs -['9'] : value out of range
+2022-06-16 23:04:15.785777 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-16 23:06:45.726684 log log closed correctly
+2022-06-16 23:06:48.655264 log new session created
+2022-06-16 23:06:54.628064 load_game_rules tn_directs -['9'] : value out of range
+2022-06-16 23:06:54.628272 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-16 23:09:37.368375 log new session created
+2022-06-16 23:09:43.297359 load_game_rules tn_directs -['9'] : value out of range
+2022-06-16 23:09:43.297570 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-16 23:10:05.712131 log log closed correctly
+2022-06-16 23:13:32.465910 log new session created
+2022-06-16 23:13:39.884553 load_game_rules colored_cell: no-numbers found
+2022-06-16 23:13:39.885692 load_game_rules tn_directs -['9'] : value out of range
+2022-06-16 23:13:39.885890 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-16 23:14:29.490611 log new session created
+2022-06-16 23:14:37.983065 load_game_rules colored_cell: no-numbers found
+2022-06-16 23:14:37.984171 load_game_rules tn_directs -['9'] : value out of range
+2022-06-16 23:14:37.984370 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-16 23:15:07.854824 log new session created
+2022-06-16 23:15:15.184481 load_game_rules colored_cell: no-numbers found
+2022-06-16 23:15:15.185611 load_game_rules tn_directs -['9'] : value out of range
+2022-06-16 23:15:15.185817 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 08:55:55.036638 log new session created
+2022-06-17 08:56:01.996121 load_game_rules colored_cell: no-numbers found
+2022-06-17 08:56:01.996297 load_game_rules colored_cell: no-numbers found
+2022-06-17 08:56:01.997243 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 08:56:01.997445 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 08:56:56.000982 log log closed correctly
+2022-06-17 08:56:58.663181 log new session created
+2022-06-17 08:57:04.715001 load_game_rules colored_cell: no-numbers found
+2022-06-17 08:57:04.715166 load_game_rules colored_cell: no-numbers found
+2022-06-17 08:57:04.716046 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 08:57:04.716244 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 09:00:08.694829 log log closed correctly
+2022-06-17 09:00:12.223160 log new session created
+2022-06-17 09:00:18.459792 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 09:00:18.460003 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 09:04:58.798790 log log closed correctly
+2022-06-17 09:05:06.902989 log new session created
+2022-06-17 09:06:10.360468 log new session created
+2022-06-17 09:06:16.171346 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 09:06:16.171556 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 09:06:58.334965 log new session created
+2022-06-17 09:07:13.536338 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 09:07:13.536556 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 09:08:24.079526 log log closed correctly
+2022-06-17 09:08:29.385312 log new session created
+2022-06-17 09:08:38.393193 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 09:08:38.393406 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 09:08:56.497649 log log closed correctly
+2022-06-17 09:09:20.474709 log new session created
+2022-06-17 09:09:29.752135 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 09:09:29.752350 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 09:09:37.346268 log log closed correctly
+2022-06-17 09:09:45.175297 log new session created
+2022-06-17 09:10:01.468835 log new session created
+2022-06-17 09:10:14.718627 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 09:10:14.718840 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 09:10:16.706055 log log closed correctly
+2022-06-17 09:11:01.011426 log new session created
+2022-06-17 09:11:06.633415 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 09:11:06.633630 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 09:11:45.741314 log log closed correctly
+2022-06-17 09:11:49.637850 log new session created
+2022-06-17 09:11:57.108974 load_game_rules colored_cell: no-numbers found
+2022-06-17 09:11:57.109874 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 09:11:57.110074 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 09:12:41.268926 log log closed correctly
+2022-06-17 09:12:45.084436 log new session created
+2022-06-17 09:12:53.000120 load_game_rules colored_cell: no-numbers found
+2022-06-17 09:12:53.000202 load_game_rules colored_cell: value out of range
+2022-06-17 09:12:53.001113 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 09:12:53.001460 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 09:13:57.448986 log log closed correctly
+2022-06-17 09:14:00.679535 log new session created
+2022-06-17 09:14:17.415187 load_game_rules colored_cell: no-numbers found
+2022-06-17 09:14:17.415269 load_game_rules colored_cell: value out of range
+2022-06-17 09:14:17.416190 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 09:14:17.416387 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 09:15:14.633265 log log closed correctly
+2022-06-17 09:15:17.897111 log new session created
+2022-06-17 09:15:23.212873 load_game_rules colored_cell: no-numbers found
+2022-06-17 09:15:23.212954 load_game_rules colored_cell: value out of range
+2022-06-17 09:15:23.213889 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 09:15:23.214091 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 09:15:45.373458 log new session created
+2022-06-17 09:15:50.560969 load_game_rules colored_cell: no-numbers found
+2022-06-17 09:15:50.561049 load_game_rules colored_cell: value out of range
+2022-06-17 09:15:50.561962 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 09:15:50.562159 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 09:16:40.979915 log new session created
+2022-06-17 09:16:47.774659 load_game_rules colored_cell: no-numbers found
+2022-06-17 09:16:47.774740 load_game_rules colored_cell: value out of range
+2022-06-17 09:16:47.775659 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 09:16:47.775903 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 09:19:07.294401 log log closed correctly
+2022-06-17 09:19:10.256214 log new session created
+2022-06-17 09:19:17.101452 load_game_rules colored_cell: no-numbers found
+2022-06-17 09:19:17.101534 load_game_rules colored_cell: value out of range
+2022-06-17 09:19:17.102443 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 09:19:17.102639 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 09:20:37.888216 log log closed correctly
+2022-06-17 09:20:40.800948 log new session created
+2022-06-17 09:20:45.956052 load_game_rules colored_cell: no-numbers found
+2022-06-17 09:20:45.956131 load_game_rules colored_cell: value out of range
+2022-06-17 09:20:45.956230 load_game_rules colored_cell: incorrect number of values
+2022-06-17 09:20:45.957103 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 09:20:45.957300 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 09:22:04.599569 log new session created
+2022-06-17 09:22:09.948411 load_game_rules colored_cell: no-numbers found
+2022-06-17 09:22:09.948494 load_game_rules colored_cell: value out of range
+2022-06-17 09:22:09.948611 load_game_rules colored_cell: incorrect number of values
+2022-06-17 09:22:09.949505 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 09:22:09.949663 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 09:25:23.075085 log new session created
+2022-06-17 09:25:28.858585 load_game_rules colored_cell: no-numbers found
+2022-06-17 09:25:28.858665 load_game_rules colored_cell: value out of range
+2022-06-17 09:25:28.859683 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 09:25:28.859880 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 09:27:49.417155 log log closed correctly
+2022-06-17 09:27:53.244960 log new session created
+2022-06-17 09:28:01.815292 load_game_rules colored_cell: no-numbers found
+2022-06-17 09:28:01.815374 load_game_rules colored_cell: value out of range
+2022-06-17 09:28:01.815692 load_game_rules colored_cell: value out of range
+2022-06-17 09:28:01.816620 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 09:28:01.816817 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 09:37:15.659685 log log closed correctly
+2022-06-17 09:37:21.088906 log new session created
+2022-06-17 09:37:27.607547 load_game_rules colored_cell: no-numbers found
+2022-06-17 09:37:27.607634 load_game_rules colored_cell: value out of range
+2022-06-17 09:37:27.607843 load_game_rules colored_cell: value out of range
+2022-06-17 09:37:27.608765 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 09:37:27.608965 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 09:38:22.607576 log log closed correctly
+2022-06-17 09:38:26.353141 log new session created
+2022-06-17 09:38:34.906588 load_game_rules colored_cell: no-numbers found
+2022-06-17 09:38:34.906676 load_game_rules colored_cell: value out of range
+2022-06-17 09:38:34.906903 load_game_rules colored_cell: value out of range
+2022-06-17 09:38:34.907821 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 09:38:34.908038 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 09:40:38.648838 log new session created
+2022-06-17 09:40:46.405694 load_game_rules colored_cell: no-numbers found
+2022-06-17 09:40:46.405774 load_game_rules colored_cell: value out of range
+2022-06-17 09:40:46.405972 load_game_rules colored_cell: no-numbers found
+2022-06-17 09:40:46.406846 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 09:40:46.407030 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 09:43:11.019150 log log closed correctly
+2022-06-17 09:43:18.866304 log new session created
+2022-06-17 09:43:24.882976 load_game_rules colored_cell: no-numbers found
+2022-06-17 09:43:24.883058 load_game_rules colored_cell: value out of range
+2022-06-17 09:43:24.883253 load_game_rules colored_cell: value out of range
+2022-06-17 09:43:24.883262 load_game_rules colored_cell: value out of range
+2022-06-17 09:43:24.884162 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 09:43:24.884362 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 09:43:58.946841 log log closed correctly
+2022-06-17 09:44:02.715270 log new session created
+2022-06-17 09:44:08.414015 load_game_rules colored_cell: no-numbers found
+2022-06-17 09:44:08.414098 load_game_rules colored_cell: value out of range
+2022-06-17 09:44:08.414292 load_game_rules colored_cell: value out of range
+2022-06-17 09:44:08.414300 load_game_rules colored_cell: value out of range
+2022-06-17 09:44:08.415206 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 09:44:08.415403 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 09:44:40.104990 log log closed correctly
+2022-06-17 09:44:44.273195 log new session created
+2022-06-17 09:44:49.755033 load_game_rules colored_cell: no-numbers found
+2022-06-17 09:44:49.755114 load_game_rules colored_cell: value out of range
+2022-06-17 09:44:49.755313 load_game_rules colored_cell: value out of range
+2022-06-17 09:44:49.755322 load_game_rules colored_cell: value out of range
+2022-06-17 09:44:49.755423 load_game_rules colored_cell: value out of range
+2022-06-17 09:44:49.756360 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 09:44:49.756557 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 09:45:00.203168 log log closed correctly
+2022-06-17 09:45:37.530595 log new session created
+2022-06-17 09:45:44.011300 load_game_rules colored_cell: no-numbers found
+2022-06-17 09:45:44.011384 load_game_rules colored_cell: value out of range
+2022-06-17 09:45:44.011617 load_game_rules colored_cell: value out of range
+2022-06-17 09:45:44.011626 load_game_rules colored_cell: value out of range
+2022-06-17 09:45:44.011740 load_game_rules colored_cell: value out of range
+2022-06-17 09:45:44.012667 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 09:45:44.012828 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 09:47:56.929668 log new session created
+2022-06-17 09:48:12.487933 load_game_rules colored_cell: no-numbers found
+2022-06-17 09:48:12.487977 load_game_rules colored_cell: value out of range
+2022-06-17 09:48:12.488099 load_game_rules colored_cell: value out of range
+2022-06-17 09:48:12.488108 load_game_rules colored_cell: value out of range
+2022-06-17 09:48:12.488170 load_game_rules colored_cell: value out of range
+2022-06-17 09:48:12.489091 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 09:48:12.489288 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 09:49:01.493939 log log closed correctly
+2022-06-17 09:49:05.065854 log new session created
+2022-06-17 09:49:10.944069 load_game_rules colored_cell: no-numbers found
+2022-06-17 09:49:10.944112 load_game_rules colored_cell: value out of range
+2022-06-17 09:49:10.944212 load_game_rules colored_cell: value out of range
+2022-06-17 09:49:10.944220 load_game_rules colored_cell: value out of range
+2022-06-17 09:49:10.944271 load_game_rules colored_cell: value out of range
+2022-06-17 09:49:10.945163 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 09:49:10.945361 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 09:49:21.243159 log log closed correctly
+2022-06-17 09:51:56.452004 log new session created
+2022-06-17 09:52:04.421638 load_game_rules colored_cell: no-numbers found
+2022-06-17 09:52:04.421741 load_game_rules colored_cell: value out of range
+2022-06-17 09:52:04.422312 load_game_rules colored_cell: value out of range
+2022-06-17 09:52:04.422321 load_game_rules colored_cell: value out of range
+2022-06-17 09:52:04.422765 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 09:52:04.422963 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 09:52:04.423012 load_game_rules colored_cell: value out of range
+2022-06-17 09:52:44.755224 load_game_rules colored_cell: no-numbers found
+2022-06-17 09:52:44.755318 load_game_rules colored_cell: value out of range
+2022-06-17 09:52:44.755859 load_game_rules colored_cell: value out of range
+2022-06-17 09:52:44.755869 load_game_rules colored_cell: value out of range
+2022-06-17 09:52:44.756295 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 09:52:44.756496 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 09:52:44.756552 load_game_rules colored_cell: value out of range
+2022-06-17 09:52:55.786896 log log closed correctly
+2022-06-17 09:57:16.202293 log new session created
+2022-06-17 09:58:08.121129 log log closed correctly
+2022-06-17 09:58:14.086341 log new session created
+2022-06-17 09:58:44.433125 log log closed correctly
+2022-06-17 09:58:47.406475 log new session created
+2022-06-17 10:00:21.304531 log new session created
+2022-06-17 10:00:51.548785 log new session created
+2022-06-17 10:04:54.822845 log new session created
+2022-06-17 10:28:13.428026 log new session created
+2022-06-17 10:28:24.231387 log log closed correctly
+2022-06-17 10:28:45.350673 log new session created
+2022-06-17 10:29:02.557094 load_game_rules colored_cell: no-numbers found
+2022-06-17 10:29:02.557143 load_game_rules colored_cell: value out of range
+2022-06-17 10:29:02.557265 load_game_rules colored_cell: value out of range
+2022-06-17 10:29:02.557275 load_game_rules colored_cell: value out of range
+2022-06-17 10:29:02.557331 load_game_rules colored_cell: value out of range
+2022-06-17 10:29:02.558266 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 10:29:02.558486 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 10:30:47.217294 log new session created
+2022-06-17 10:30:53.339511 load_game_rules colored_cell: no-numbers found
+2022-06-17 10:30:53.339557 load_game_rules colored_cell: value out of range
+2022-06-17 10:30:53.339665 load_game_rules colored_cell: value out of range
+2022-06-17 10:30:53.339673 load_game_rules colored_cell: value out of range
+2022-06-17 10:30:53.339725 load_game_rules colored_cell: value out of range
+2022-06-17 10:30:53.340672 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 10:30:53.340878 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 10:30:58.438260 log log closed correctly
+2022-06-17 10:34:09.928308 log new session created
+2022-06-17 10:34:17.660607 load_game_rules colored_cell: no-numbers found
+2022-06-17 10:34:17.660653 load_game_rules colored_cell: value out of range
+2022-06-17 10:34:17.660793 load_game_rules colored_cell: value out of range
+2022-06-17 10:34:17.660803 load_game_rules colored_cell: value out of range
+2022-06-17 10:34:17.660874 load_game_rules colored_cell: value out of range
+2022-06-17 10:34:17.661847 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 10:34:17.662107 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 10:34:33.884847 log new session created
+2022-06-17 10:34:40.648785 load_game_rules colored_cell: no-numbers found
+2022-06-17 10:34:40.648831 load_game_rules colored_cell: value out of range
+2022-06-17 10:34:40.649141 load_game_rules colored_cell: value out of range
+2022-06-17 10:34:40.649152 load_game_rules colored_cell: value out of range
+2022-06-17 10:34:40.649220 load_game_rules colored_cell: value out of range
+2022-06-17 10:34:40.650192 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 10:34:40.650401 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 10:35:29.875354 log new session created
+2022-06-17 10:35:36.579255 load_game_rules colored_cell: no-numbers found
+2022-06-17 10:35:36.579301 load_game_rules colored_cell: value out of range
+2022-06-17 10:35:36.579439 load_game_rules colored_cell: value out of range
+2022-06-17 10:35:36.579448 load_game_rules colored_cell: value out of range
+2022-06-17 10:35:36.579523 load_game_rules colored_cell: value out of range
+2022-06-17 10:35:36.580493 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 10:35:36.580702 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 10:35:51.512961 load_game_rules colored_cell: no-numbers found
+2022-06-17 10:35:51.513002 load_game_rules colored_cell: value out of range
+2022-06-17 10:35:51.513156 load_game_rules colored_cell: value out of range
+2022-06-17 10:35:51.513165 load_game_rules colored_cell: value out of range
+2022-06-17 10:35:51.513249 load_game_rules colored_cell: value out of range
+2022-06-17 10:35:51.514224 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 10:35:51.514435 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 10:36:00.973579 log log closed correctly
+2022-06-17 10:36:57.391998 log new session created
+2022-06-17 10:40:12.326182 log new session created
+2022-06-17 10:40:19.993595 load_game_rules colored_cell: no-numbers found
+2022-06-17 10:40:19.993639 load_game_rules colored_cell: value out of range
+2022-06-17 10:40:19.993753 load_game_rules colored_cell: value out of range
+2022-06-17 10:40:19.993762 load_game_rules colored_cell: value out of range
+2022-06-17 10:40:19.993836 load_game_rules colored_cell: value out of range
+2022-06-17 10:40:19.994809 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 10:40:19.995159 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 10:40:23.032960 log log closed correctly
+2022-06-17 10:40:42.422049 log new session created
+2022-06-17 10:40:49.778067 load_game_rules colored_cell: no-numbers found
+2022-06-17 10:40:49.778112 load_game_rules colored_cell: value out of range
+2022-06-17 10:40:49.778255 load_game_rules colored_cell: value out of range
+2022-06-17 10:40:49.778264 load_game_rules colored_cell: value out of range
+2022-06-17 10:40:49.778339 load_game_rules colored_cell: value out of range
+2022-06-17 10:40:49.779488 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 10:40:49.779706 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 10:42:07.110608 log new session created
+2022-06-17 10:42:16.971095 load_game_rules colored_cell: no-numbers found
+2022-06-17 10:42:16.971164 load_game_rules colored_cell: value out of range
+2022-06-17 10:42:16.971344 load_game_rules colored_cell: value out of range
+2022-06-17 10:42:16.971358 load_game_rules colored_cell: value out of range
+2022-06-17 10:42:16.971451 load_game_rules colored_cell: value out of range
+2022-06-17 10:42:16.972415 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 10:42:16.972623 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 10:55:11.830510 log new session created
+2022-06-17 10:55:20.475821 load_game_rules colored_cell: no-numbers found
+2022-06-17 10:55:20.475864 load_game_rules colored_cell: value out of range
+2022-06-17 10:55:20.475985 load_game_rules colored_cell: value out of range
+2022-06-17 10:55:20.475993 load_game_rules colored_cell: value out of range
+2022-06-17 10:55:20.476054 load_game_rules colored_cell: value out of range
+2022-06-17 10:55:20.476969 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 10:55:20.477168 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 11:08:11.883470 log new session created
+2022-06-17 11:08:18.393623 load_game_rules colored_cell: no-numbers found
+2022-06-17 11:08:18.393667 load_game_rules colored_cell: value out of range
+2022-06-17 11:08:18.393747 load_game_rules colored_cell: value out of range
+2022-06-17 11:08:18.393754 load_game_rules colored_cell: value out of range
+2022-06-17 11:08:18.393798 load_game_rules colored_cell: value out of range
+2022-06-17 11:08:18.394710 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 11:08:18.394912 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 11:08:53.156957 log new session created
+2022-06-17 11:14:41.487715 log new session created
+2022-06-17 11:14:49.779603 load_game_rules colored_cell: no-numbers found
+2022-06-17 11:14:49.779646 load_game_rules colored_cell: value out of range
+2022-06-17 11:14:49.779695 load_game_rules colored_cell: value out of range
+2022-06-17 11:14:49.779701 load_game_rules colored_cell: value out of range
+2022-06-17 11:14:49.779724 load_game_rules colored_cell: value out of range
+2022-06-17 11:14:49.780520 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 11:14:49.780677 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 11:17:11.214194 log new session created
+2022-06-17 11:17:18.375984 load_game_rules colored_cell: no-numbers found
+2022-06-17 11:17:18.376025 load_game_rules colored_cell: value out of range
+2022-06-17 11:17:18.376105 load_game_rules colored_cell: value out of range
+2022-06-17 11:17:18.376113 load_game_rules colored_cell: value out of range
+2022-06-17 11:17:18.376156 load_game_rules colored_cell: value out of range
+2022-06-17 11:17:18.377052 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 11:17:18.377250 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 11:20:41.986053 log new session created
+2022-06-17 11:20:48.391590 load_game_rules colored_cell: no-numbers found
+2022-06-17 11:20:48.391631 load_game_rules colored_cell: value out of range
+2022-06-17 11:20:48.391687 load_game_rules colored_cell: value out of range
+2022-06-17 11:20:48.391695 load_game_rules colored_cell: value out of range
+2022-06-17 11:20:48.391718 load_game_rules colored_cell: value out of range
+2022-06-17 11:20:48.392601 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 11:20:48.392799 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 11:21:10.929416 log log closed correctly
+2022-06-17 11:22:46.663375 log new session created
+2022-06-17 11:23:18.265152 load_game_rules colored_cell: no-numbers found
+2022-06-17 11:23:18.265199 load_game_rules colored_cell: value out of range
+2022-06-17 11:23:18.265248 load_game_rules colored_cell: value out of range
+2022-06-17 11:23:18.265254 load_game_rules colored_cell: value out of range
+2022-06-17 11:23:18.265277 load_game_rules colored_cell: value out of range
+2022-06-17 11:23:18.266162 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 11:23:18.266366 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 11:23:40.424753 load_game_rules colored_cell: no-numbers found
+2022-06-17 11:23:40.424790 load_game_rules colored_cell: value out of range
+2022-06-17 11:23:40.424836 load_game_rules colored_cell: value out of range
+2022-06-17 11:23:40.424841 load_game_rules colored_cell: value out of range
+2022-06-17 11:23:40.424865 load_game_rules colored_cell: value out of range
+2022-06-17 11:23:40.425741 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 11:23:40.425943 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 11:24:52.490892 log log closed correctly
+2022-06-17 13:19:31.727388 log new session created
+2022-06-17 13:19:43.103949 load_game_rules colored_cell: no-numbers found
+2022-06-17 13:19:43.103994 load_game_rules colored_cell: value out of range
+2022-06-17 13:19:43.104043 load_game_rules colored_cell: value out of range
+2022-06-17 13:19:43.104068 load_game_rules colored_cell: value out of range
+2022-06-17 13:19:43.104976 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 13:19:43.105172 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 13:20:17.839802 log new session created
+2022-06-17 13:20:33.973862 load_game_rules colored_cell: no-numbers found
+2022-06-17 13:20:33.973908 load_game_rules colored_cell: value out of range
+2022-06-17 13:20:33.973959 load_game_rules colored_cell: value out of range
+2022-06-17 13:20:33.973966 load_game_rules colored_cell: value out of range
+2022-06-17 13:20:33.973990 load_game_rules colored_cell: value out of range
+2022-06-17 13:20:33.974915 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 13:20:33.975116 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 13:20:50.604303 load_game_rules colored_cell: no-numbers found
+2022-06-17 13:20:50.604343 load_game_rules colored_cell: value out of range
+2022-06-17 13:20:50.604393 load_game_rules colored_cell: value out of range
+2022-06-17 13:20:50.604399 load_game_rules colored_cell: value out of range
+2022-06-17 13:20:50.604423 load_game_rules colored_cell: value out of range
+2022-06-17 13:20:50.605350 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 13:20:50.605551 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 13:21:04.429624 log log closed correctly
+2022-06-17 13:31:28.088143 log new session created
+2022-06-17 13:31:36.604723 load_game_rules colored_cell: no-numbers found
+2022-06-17 13:31:36.604794 load_game_rules colored_cell: value out of range
+2022-06-17 13:31:36.604869 load_game_rules colored_cell: value out of range
+2022-06-17 13:31:36.604879 load_game_rules colored_cell: value out of range
+2022-06-17 13:31:36.604914 load_game_rules colored_cell: value out of range
+2022-06-17 13:31:36.605960 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 13:31:36.606165 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 13:32:05.084457 log new session created
+2022-06-17 13:32:13.774383 load_game_rules colored_cell: no-numbers found
+2022-06-17 13:32:13.774416 load_game_rules colored_cell: value out of range
+2022-06-17 13:32:13.774455 load_game_rules colored_cell: value out of range
+2022-06-17 13:32:13.774460 load_game_rules colored_cell: value out of range
+2022-06-17 13:32:13.774480 load_game_rules colored_cell: value out of range
+2022-06-17 13:32:13.775217 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 13:32:13.775378 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 13:32:35.694581 log new session created
+2022-06-17 13:32:42.627970 load_game_rules colored_cell: no-numbers found
+2022-06-17 13:32:42.628013 load_game_rules colored_cell: value out of range
+2022-06-17 13:32:42.628062 load_game_rules colored_cell: value out of range
+2022-06-17 13:32:42.628068 load_game_rules colored_cell: value out of range
+2022-06-17 13:32:42.628092 load_game_rules colored_cell: value out of range
+2022-06-17 14:18:47.739049 log new session created
+2022-06-17 14:19:13.985252 load_game_rules colored_cell: no-numbers found
+2022-06-17 14:19:13.985311 load_game_rules colored_cell: value out of range
+2022-06-17 14:19:13.985356 load_game_rules colored_cell: value out of range
+2022-06-17 14:19:13.985363 load_game_rules colored_cell: value out of range
+2022-06-17 14:19:13.985386 load_game_rules colored_cell: value out of range
+2022-06-17 14:19:27.700130 log new session created
+2022-06-17 14:19:35.262346 load_game_rules colored_cell: no-numbers found
+2022-06-17 14:19:35.262392 load_game_rules colored_cell: value out of range
+2022-06-17 14:19:35.262437 load_game_rules colored_cell: value out of range
+2022-06-17 14:19:35.262443 load_game_rules colored_cell: value out of range
+2022-06-17 14:19:35.262465 load_game_rules colored_cell: value out of range
+2022-06-17 14:19:35.264178 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 14:19:35.264620 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 14:20:00.912014 load_game_rules colored_cell: no-numbers found
+2022-06-17 14:20:00.912067 load_game_rules colored_cell: value out of range
+2022-06-17 14:20:00.912121 load_game_rules colored_cell: value out of range
+2022-06-17 14:20:00.912128 load_game_rules colored_cell: value out of range
+2022-06-17 14:20:00.912156 load_game_rules colored_cell: value out of range
+2022-06-17 14:20:00.913236 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 14:20:00.913463 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 14:20:52.402690 log new session created
+2022-06-17 14:20:59.810525 load_game_rules colored_cell: no-numbers found
+2022-06-17 14:20:59.810637 load_game_rules colored_cell: value out of range
+2022-06-17 14:20:59.810696 load_game_rules colored_cell: value out of range
+2022-06-17 14:20:59.810704 load_game_rules colored_cell: value out of range
+2022-06-17 14:20:59.810733 load_game_rules colored_cell: value out of range
+2022-06-17 14:20:59.812202 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 14:20:59.812493 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 14:30:03.787119 log log closed correctly
+2022-06-17 14:31:30.867052 log new session created
+2022-06-17 14:31:38.393565 load_game_rules colored_cell: no-numbers found
+2022-06-17 14:31:38.393622 load_game_rules colored_cell: value out of range
+2022-06-17 14:31:38.393674 load_game_rules colored_cell: value out of range
+2022-06-17 14:31:38.393680 load_game_rules colored_cell: value out of range
+2022-06-17 14:31:38.393705 load_game_rules colored_cell: value out of range
+2022-06-17 14:31:38.393767 load_game_rules loaded_cell: no-numbers found
+2022-06-17 14:31:38.394737 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 14:31:38.394951 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 14:33:08.412792 log new session created
+2022-06-17 14:33:16.252680 load_game_rules colored_cell: no-numbers found
+2022-06-17 14:33:16.252724 load_game_rules colored_cell: value out of range
+2022-06-17 14:33:16.252772 load_game_rules colored_cell: value out of range
+2022-06-17 14:33:16.252778 load_game_rules colored_cell: value out of range
+2022-06-17 14:33:16.252801 load_game_rules colored_cell: value out of range
+2022-06-17 14:33:16.252863 load_game_rules loaded_cell: no-numbers found
+2022-06-17 14:33:16.254253 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 14:33:16.254614 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 14:33:33.910171 log log closed correctly
+2022-06-17 14:33:38.068333 log new session created
+2022-06-17 14:33:45.005298 load_game_rules colored_cell: no-numbers found
+2022-06-17 14:33:45.005427 load_game_rules colored_cell: value out of range
+2022-06-17 14:33:45.005634 load_game_rules colored_cell: value out of range
+2022-06-17 14:33:45.005659 load_game_rules colored_cell: value out of range
+2022-06-17 14:33:45.005701 load_game_rules colored_cell: value out of range
+2022-06-17 14:33:45.005802 load_game_rules loaded_cell: no-numbers found
+2022-06-17 14:33:45.007204 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 14:33:45.007499 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 14:34:03.480892 log new session created
+2022-06-17 14:34:10.293763 load_game_rules colored_cell: no-numbers found
+2022-06-17 14:34:10.293824 load_game_rules colored_cell: value out of range
+2022-06-17 14:34:10.293888 load_game_rules colored_cell: value out of range
+2022-06-17 14:34:10.293896 load_game_rules colored_cell: value out of range
+2022-06-17 14:34:10.293926 load_game_rules colored_cell: value out of range
+2022-06-17 14:34:10.295202 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 14:34:10.295730 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 14:44:46.633316 log log closed correctly
+2022-06-17 14:44:52.491761 log new session created
+2022-06-17 14:44:59.781909 load_game_rules colored_cell: no-numbers found
+2022-06-17 14:44:59.781973 load_game_rules colored_cell: value out of range
+2022-06-17 14:44:59.782026 load_game_rules colored_cell: value out of range
+2022-06-17 14:44:59.782033 load_game_rules colored_cell: value out of range
+2022-06-17 14:44:59.782087 load_game_rules colored_cell: value out of range
+2022-06-17 14:44:59.782198 load_game_rules loaded_cell: no-numbers found
+2022-06-17 14:44:59.783464 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 14:44:59.783788 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 14:45:29.131829 log new session created
+2022-06-17 14:45:37.020334 load_game_rules colored_cell: no-numbers found
+2022-06-17 14:45:37.020386 load_game_rules colored_cell: value out of range
+2022-06-17 14:45:37.020437 load_game_rules colored_cell: value out of range
+2022-06-17 14:45:37.020444 load_game_rules colored_cell: value out of range
+2022-06-17 14:45:37.020469 load_game_rules colored_cell: value out of range
+2022-06-17 14:45:37.020538 load_game_rules loaded_cell: no-numbers found
+2022-06-17 14:45:37.021968 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 14:45:37.022331 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 14:46:08.528822 log new session created
+2022-06-17 14:46:17.952598 load_game_rules colored_cell: no-numbers found
+2022-06-17 14:46:17.952806 load_game_rules colored_cell: value out of range
+2022-06-17 14:46:17.952910 load_game_rules colored_cell: value out of range
+2022-06-17 14:46:17.952963 load_game_rules colored_cell: value out of range
+2022-06-17 14:46:17.953021 load_game_rules colored_cell: value out of range
+2022-06-17 14:46:17.953176 load_game_rules loaded_cell: no-numbers found
+2022-06-17 14:46:17.954832 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 14:46:17.955803 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 14:47:07.950296 log log closed correctly
+2022-06-17 14:47:13.867952 log new session created
+2022-06-17 14:47:24.693739 load_game_rules colored_cell: no-numbers found
+2022-06-17 14:47:24.693787 load_game_rules colored_cell: value out of range
+2022-06-17 14:47:24.693835 load_game_rules colored_cell: value out of range
+2022-06-17 14:47:24.693841 load_game_rules colored_cell: value out of range
+2022-06-17 14:47:24.693864 load_game_rules colored_cell: value out of range
+2022-06-17 14:47:24.693933 load_game_rules loaded_cell: no-numbers found
+2022-06-17 14:47:24.694958 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 14:47:24.695304 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 14:49:31.017595 log new session created
+2022-06-17 14:49:38.687957 load_game_rules colored_cell: no-numbers found
+2022-06-17 14:49:38.688020 load_game_rules colored_cell: value out of range
+2022-06-17 14:49:38.688102 load_game_rules colored_cell: value out of range
+2022-06-17 14:49:38.688111 load_game_rules colored_cell: value out of range
+2022-06-17 14:49:38.688141 load_game_rules colored_cell: value out of range
+2022-06-17 14:49:38.688239 load_game_rules loaded_cell: no-numbers found
+2022-06-17 14:49:38.689387 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 14:49:38.689702 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 14:50:22.735129 log new session created
+2022-06-17 14:50:29.548718 load_game_rules colored_cell: no-numbers found
+2022-06-17 14:50:29.548777 load_game_rules colored_cell: value out of range
+2022-06-17 14:50:29.548834 load_game_rules colored_cell: value out of range
+2022-06-17 14:50:29.548841 load_game_rules colored_cell: value out of range
+2022-06-17 14:50:29.548869 load_game_rules colored_cell: value out of range
+2022-06-17 14:51:14.638185 log new session created
+2022-06-17 14:51:23.234544 load_game_rules colored_cell: no-numbers found
+2022-06-17 14:51:23.234597 load_game_rules colored_cell: value out of range
+2022-06-17 14:51:23.234648 load_game_rules colored_cell: value out of range
+2022-06-17 14:51:23.234655 load_game_rules colored_cell: value out of range
+2022-06-17 14:51:23.234680 load_game_rules colored_cell: value out of range
+2022-06-17 14:51:39.987730 log new session created
+2022-06-17 14:51:46.689538 load_game_rules colored_cell: no-numbers found
+2022-06-17 14:51:46.689590 load_game_rules colored_cell: value out of range
+2022-06-17 14:51:46.689641 load_game_rules colored_cell: value out of range
+2022-06-17 14:51:46.689648 load_game_rules colored_cell: value out of range
+2022-06-17 14:51:46.689672 load_game_rules colored_cell: value out of range
+2022-06-17 14:51:46.689748 load_game_rules loaded_cell: no-numbers found
+2022-06-17 14:51:46.690684 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 14:51:46.690893 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 14:52:42.377303 log new session created
+2022-06-17 14:52:49.025795 load_game_rules colored_cell: no-numbers found
+2022-06-17 14:52:49.025875 load_game_rules colored_cell: value out of range
+2022-06-17 14:52:49.025959 load_game_rules colored_cell: value out of range
+2022-06-17 14:52:49.025970 load_game_rules colored_cell: value out of range
+2022-06-17 14:52:49.026014 load_game_rules colored_cell: value out of range
+2022-06-17 14:52:49.027798 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 14:52:49.028102 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 14:53:06.743624 log new session created
+2022-06-17 14:53:13.366885 load_game_rules colored_cell: no-numbers found
+2022-06-17 14:53:13.366963 load_game_rules colored_cell: value out of range
+2022-06-17 14:53:13.367052 load_game_rules colored_cell: value out of range
+2022-06-17 14:53:13.367063 load_game_rules colored_cell: value out of range
+2022-06-17 14:53:13.367104 load_game_rules colored_cell: value out of range
+2022-06-17 14:53:13.369942 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 14:53:13.370410 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 15:00:49.482059 log log closed correctly
+2022-06-17 15:00:54.216950 log new session created
+2022-06-17 15:01:02.428915 load_game_rules colored_cell: no-numbers found
+2022-06-17 15:01:02.428958 load_game_rules colored_cell: value out of range
+2022-06-17 15:01:02.428998 load_game_rules colored_cell: value out of range
+2022-06-17 15:01:02.429004 load_game_rules colored_cell: value out of range
+2022-06-17 15:01:02.429024 load_game_rules colored_cell: value out of range
+2022-06-17 15:01:02.429914 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 15:01:02.430092 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 15:01:44.583725 log log closed correctly
+2022-06-17 15:01:48.346309 log new session created
+2022-06-17 15:01:54.249660 load_game_rules colored_cell: no-numbers found
+2022-06-17 15:01:54.249703 load_game_rules colored_cell: value out of range
+2022-06-17 15:01:54.249741 load_game_rules colored_cell: value out of range
+2022-06-17 15:01:54.249745 load_game_rules colored_cell: value out of range
+2022-06-17 15:01:54.249763 load_game_rules colored_cell: value out of range
+2022-06-17 15:01:54.250550 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 15:01:54.250720 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 15:08:52.272630 log log closed correctly
+2022-06-17 15:08:56.441809 log new session created
+2022-06-17 15:09:02.437954 load_game_rules colored_cell: no-numbers found
+2022-06-17 15:09:02.437994 load_game_rules colored_cell: value out of range
+2022-06-17 15:09:02.438034 load_game_rules colored_cell: value out of range
+2022-06-17 15:09:02.438039 load_game_rules colored_cell: value out of range
+2022-06-17 15:09:02.438057 load_game_rules colored_cell: value out of range
+2022-06-17 15:09:02.438901 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 15:09:02.439073 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 15:10:43.334453 log log closed correctly
+2022-06-17 16:02:09.584064 log new session created
+2022-06-17 16:02:30.953442 load_game_rules colored_cell: no-numbers found
+2022-06-17 16:02:30.953497 load_game_rules colored_cell: value out of range
+2022-06-17 16:02:30.953548 load_game_rules colored_cell: value out of range
+2022-06-17 16:02:30.953555 load_game_rules colored_cell: value out of range
+2022-06-17 16:02:30.953579 load_game_rules colored_cell: value out of range
+2022-06-17 16:02:30.954757 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 16:02:30.954964 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 16:02:55.137777 load_game_rules colored_cell: no-numbers found
+2022-06-17 16:02:55.137819 load_game_rules colored_cell: value out of range
+2022-06-17 16:02:55.137867 load_game_rules colored_cell: value out of range
+2022-06-17 16:02:55.137873 load_game_rules colored_cell: value out of range
+2022-06-17 16:02:55.137897 load_game_rules colored_cell: value out of range
+2022-06-17 16:02:55.139052 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 16:02:55.139242 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 16:03:13.137119 log log closed correctly
+2022-06-17 16:18:07.610691 log new session created
+2022-06-17 16:18:15.594605 load_game_rules colored_cell: no-numbers found
+2022-06-17 16:18:15.594668 load_game_rules colored_cell: value out of range
+2022-06-17 16:18:15.594721 load_game_rules colored_cell: value out of range
+2022-06-17 16:18:15.594728 load_game_rules colored_cell: value out of range
+2022-06-17 16:18:15.594753 load_game_rules colored_cell: value out of range
+2022-06-17 16:18:15.596005 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 16:18:15.596229 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 16:18:58.513162 log new session created
+2022-06-17 16:19:05.653522 load_game_rules colored_cell: no-numbers found
+2022-06-17 16:19:05.653648 load_game_rules colored_cell: value out of range
+2022-06-17 16:19:05.653731 load_game_rules colored_cell: value out of range
+2022-06-17 16:19:05.653745 load_game_rules colored_cell: value out of range
+2022-06-17 16:19:05.653783 load_game_rules colored_cell: value out of range
+2022-06-17 16:19:05.655677 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 16:19:05.656044 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 16:20:15.408119 log log closed correctly
+2022-06-17 16:20:19.126040 log new session created
+2022-06-17 16:20:27.631010 load_game_rules colored_cell: no-numbers found
+2022-06-17 16:20:27.631066 load_game_rules colored_cell: value out of range
+2022-06-17 16:20:27.631115 load_game_rules colored_cell: value out of range
+2022-06-17 16:20:27.631121 load_game_rules colored_cell: value out of range
+2022-06-17 16:20:27.631144 load_game_rules colored_cell: value out of range
+2022-06-17 16:20:27.632408 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 16:20:27.632645 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 16:22:44.130790 log log closed correctly
+2022-06-17 16:22:48.016608 log new session created
+2022-06-17 16:22:55.806957 load_game_rules colored_cell: no-numbers found
+2022-06-17 16:22:55.807011 load_game_rules colored_cell: value out of range
+2022-06-17 16:22:55.807064 load_game_rules colored_cell: value out of range
+2022-06-17 16:22:55.807070 load_game_rules colored_cell: value out of range
+2022-06-17 16:22:55.807094 load_game_rules colored_cell: value out of range
+2022-06-17 16:22:55.808575 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 16:22:55.809055 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 16:23:33.848310 log log closed correctly
+2022-06-17 16:26:08.250193 log new session created
+2022-06-17 16:26:20.344747 load_game_rules colored_cell: no-numbers found
+2022-06-17 16:26:20.344893 load_game_rules colored_cell: value out of range
+2022-06-17 16:26:20.344978 load_game_rules colored_cell: value out of range
+2022-06-17 16:26:20.344989 load_game_rules colored_cell: value out of range
+2022-06-17 16:26:20.345032 load_game_rules colored_cell: value out of range
+2022-06-17 16:26:20.347307 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 16:26:20.347647 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 16:27:01.981302 log log closed correctly
+2022-06-17 16:27:06.740856 log new session created
+2022-06-17 16:27:13.306331 load_game_rules colored_cell: no-numbers found
+2022-06-17 16:27:13.306414 load_game_rules colored_cell: value out of range
+2022-06-17 16:27:13.306470 load_game_rules colored_cell: value out of range
+2022-06-17 16:27:13.306477 load_game_rules colored_cell: value out of range
+2022-06-17 16:27:13.306504 load_game_rules colored_cell: value out of range
+2022-06-17 16:27:13.307956 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 16:27:13.308219 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 16:28:06.695315 log log closed correctly
+2022-06-17 16:28:10.294664 log new session created
+2022-06-17 16:28:16.339302 load_game_rules colored_cell: no-numbers found
+2022-06-17 16:28:16.339360 load_game_rules colored_cell: value out of range
+2022-06-17 16:28:16.339412 load_game_rules colored_cell: value out of range
+2022-06-17 16:28:16.339419 load_game_rules colored_cell: value out of range
+2022-06-17 16:28:16.339444 load_game_rules colored_cell: value out of range
+2022-06-17 16:28:16.340707 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 16:28:16.340923 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 16:28:20.454240 log log closed correctly
+2022-06-17 16:29:52.046581 log new session created
+2022-06-17 16:29:58.718233 load_game_rules colored_cell: no-numbers found
+2022-06-17 16:29:58.718357 load_game_rules colored_cell: value out of range
+2022-06-17 16:29:58.718436 load_game_rules colored_cell: value out of range
+2022-06-17 16:29:58.718449 load_game_rules colored_cell: value out of range
+2022-06-17 16:29:58.718494 load_game_rules colored_cell: value out of range
+2022-06-17 16:29:58.720445 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 16:29:58.720924 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 16:34:43.063723 load_game_rules colored_cell: no-numbers found
+2022-06-17 16:34:43.063775 load_game_rules colored_cell: value out of range
+2022-06-17 16:34:43.063825 load_game_rules colored_cell: value out of range
+2022-06-17 16:34:43.063832 load_game_rules colored_cell: value out of range
+2022-06-17 16:34:43.063856 load_game_rules colored_cell: value out of range
+2022-06-17 16:34:43.064922 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 16:34:43.065135 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 16:35:00.540594 load_game_rules colored_cell: no-numbers found
+2022-06-17 16:35:00.540670 load_game_rules colored_cell: value out of range
+2022-06-17 16:35:00.540736 load_game_rules colored_cell: value out of range
+2022-06-17 16:35:00.540746 load_game_rules colored_cell: value out of range
+2022-06-17 16:35:00.540777 load_game_rules colored_cell: value out of range
+2022-06-17 16:35:00.542185 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 16:35:00.542523 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 16:35:05.331720 load_game_rules colored_cell: no-numbers found
+2022-06-17 16:35:05.331761 load_game_rules colored_cell: value out of range
+2022-06-17 16:35:05.331811 load_game_rules colored_cell: value out of range
+2022-06-17 16:35:05.331818 load_game_rules colored_cell: value out of range
+2022-06-17 16:35:05.331843 load_game_rules colored_cell: value out of range
+2022-06-17 16:35:05.333984 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 16:35:05.334682 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 16:35:22.954809 log log closed correctly
+2022-06-17 17:27:29.524451 log new session created
+2022-06-17 17:27:37.829467 load_game_rules colored_cell: no-numbers found
+2022-06-17 17:27:37.829528 load_game_rules colored_cell: value out of range
+2022-06-17 17:27:37.829809 load_game_rules colored_cell: value out of range
+2022-06-17 17:27:37.829820 load_game_rules colored_cell: value out of range
+2022-06-17 17:27:37.829849 load_game_rules colored_cell: value out of range
+2022-06-17 17:27:37.830148 load_game_rules loaded_cell: filepath does not exist
+2022-06-17 17:27:37.831157 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 17:27:37.831372 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 17:28:01.102470 load_game_rules colored_cell: no-numbers found
+2022-06-17 17:28:01.102547 load_game_rules colored_cell: value out of range
+2022-06-17 17:28:01.102615 load_game_rules colored_cell: value out of range
+2022-06-17 17:28:01.102624 load_game_rules colored_cell: value out of range
+2022-06-17 17:28:01.102656 load_game_rules colored_cell: value out of range
+2022-06-17 17:28:01.103051 load_game_rules loaded_cell: incorrect number of ';' 
+2022-06-17 17:28:01.104411 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 17:28:01.104714 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 17:28:25.980260 load_game_rules colored_cell: no-numbers found
+2022-06-17 17:28:25.980337 load_game_rules colored_cell: value out of range
+2022-06-17 17:28:25.980405 load_game_rules colored_cell: value out of range
+2022-06-17 17:28:25.980415 load_game_rules colored_cell: value out of range
+2022-06-17 17:28:25.980446 load_game_rules colored_cell: value out of range
+2022-06-17 17:28:25.980806 load_game_rules loaded_cell: incorrect number of ';' 
+2022-06-17 17:28:25.981862 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 17:28:25.982092 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 17:29:10.344925 load_game_rules colored_cell: no-numbers found
+2022-06-17 17:29:10.345040 load_game_rules colored_cell: value out of range
+2022-06-17 17:29:10.345135 load_game_rules colored_cell: value out of range
+2022-06-17 17:29:10.345146 load_game_rules colored_cell: value out of range
+2022-06-17 17:29:10.345190 load_game_rules colored_cell: value out of range
+2022-06-17 17:29:10.347084 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 17:29:10.347393 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 17:29:23.042488 load_game_rules colored_cell: no-numbers found
+2022-06-17 17:29:23.042618 load_game_rules colored_cell: value out of range
+2022-06-17 17:29:23.042716 load_game_rules colored_cell: value out of range
+2022-06-17 17:29:23.042733 load_game_rules colored_cell: value out of range
+2022-06-17 17:29:23.042787 load_game_rules colored_cell: value out of range
+2022-06-17 17:37:15.107847 log new session created
+2022-06-17 17:37:21.022437 load_game_rules colored_cell: no-numbers found
+2022-06-17 17:37:21.022531 load_game_rules colored_cell: value out of range
+2022-06-17 17:37:21.022669 load_game_rules colored_cell: value out of range
+2022-06-17 17:37:21.022677 load_game_rules colored_cell: value out of range
+2022-06-17 17:37:21.022702 load_game_rules colored_cell: value out of range
+2022-06-17 17:37:21.022978 load_game_rules loaded_cell: incorrect number of values
+2022-06-17 17:37:21.024189 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 17:37:21.024521 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 17:38:15.141690 load_game_rules colored_cell: no-numbers found
+2022-06-17 17:38:15.141804 load_game_rules colored_cell: value out of range
+2022-06-17 17:38:15.141885 load_game_rules colored_cell: value out of range
+2022-06-17 17:38:15.141897 load_game_rules colored_cell: value out of range
+2022-06-17 17:38:15.141934 load_game_rules colored_cell: value out of range
+2022-06-17 17:38:15.142399 load_game_rules loaded_cell: incorrect number of ';' 
+2022-06-17 17:38:15.143874 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 17:38:15.144173 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 17:38:40.117917 load_game_rules colored_cell: no-numbers found
+2022-06-17 17:38:40.117960 load_game_rules colored_cell: value out of range
+2022-06-17 17:38:40.118009 load_game_rules colored_cell: value out of range
+2022-06-17 17:38:40.118015 load_game_rules colored_cell: value out of range
+2022-06-17 17:38:40.118041 load_game_rules colored_cell: value out of range
+2022-06-17 17:38:40.118233 load_game_rules loaded_cell: incorrect number of ';' 
+2022-06-17 17:38:40.120068 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 17:38:40.120514 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 17:38:59.071523 load_game_rules colored_cell: no-numbers found
+2022-06-17 17:38:59.071576 load_game_rules colored_cell: value out of range
+2022-06-17 17:38:59.071624 load_game_rules colored_cell: value out of range
+2022-06-17 17:38:59.071631 load_game_rules colored_cell: value out of range
+2022-06-17 17:38:59.071655 load_game_rules colored_cell: value out of range
+2022-06-17 17:38:59.071893 load_game_rules loaded_cell: value out of range
+2022-06-17 17:38:59.072915 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 17:38:59.073163 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 17:39:20.128836 load_game_rules colored_cell: no-numbers found
+2022-06-17 17:39:20.128882 load_game_rules colored_cell: value out of range
+2022-06-17 17:39:20.128929 load_game_rules colored_cell: value out of range
+2022-06-17 17:39:20.128935 load_game_rules colored_cell: value out of range
+2022-06-17 17:39:20.128958 load_game_rules colored_cell: value out of range
+2022-06-17 17:39:20.129128 load_game_rules loaded_cell: incorrect number of ';' 
+2022-06-17 17:39:20.130002 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 17:39:20.130201 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 17:40:21.715236 log log closed correctly
+2022-06-17 17:40:25.352515 log new session created
+2022-06-17 17:40:31.152299 load_game_rules colored_cell: no-numbers found
+2022-06-17 17:40:31.152350 load_game_rules colored_cell: value out of range
+2022-06-17 17:40:31.152393 load_game_rules colored_cell: value out of range
+2022-06-17 17:40:31.152398 load_game_rules colored_cell: value out of range
+2022-06-17 17:40:31.152419 load_game_rules colored_cell: value out of range
+2022-06-17 17:40:31.152626 load_game_rules loaded_cell: incorrect number of values
+2022-06-17 17:40:31.153420 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 17:40:31.153597 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 17:42:33.024212 log log closed correctly
+2022-06-17 17:43:53.856085 log new session created
+2022-06-17 17:44:01.133935 load_game_rules colored_cell: no-numbers found
+2022-06-17 17:44:01.134079 load_game_rules colored_cell: value out of range
+2022-06-17 17:44:01.134152 load_game_rules colored_cell: value out of range
+2022-06-17 17:44:01.134165 load_game_rules colored_cell: value out of range
+2022-06-17 17:44:01.134200 load_game_rules colored_cell: value out of range
+2022-06-17 17:44:46.198910 log new session created
+2022-06-17 17:44:53.641652 load_game_rules colored_cell: no-numbers found
+2022-06-17 17:44:53.641710 load_game_rules colored_cell: value out of range
+2022-06-17 17:44:53.641766 load_game_rules colored_cell: value out of range
+2022-06-17 17:44:53.641773 load_game_rules colored_cell: value out of range
+2022-06-17 17:44:53.641799 load_game_rules colored_cell: value out of range
+2022-06-17 17:45:28.289774 log new session created
+2022-06-17 17:45:34.363151 load_game_rules colored_cell: no-numbers found
+2022-06-17 17:45:34.363205 load_game_rules colored_cell: value out of range
+2022-06-17 17:45:34.363254 load_game_rules colored_cell: value out of range
+2022-06-17 17:45:34.363260 load_game_rules colored_cell: value out of range
+2022-06-17 17:45:34.363282 load_game_rules colored_cell: value out of range
+2022-06-17 17:47:50.567117 log new session created
+2022-06-17 17:47:56.731551 load_game_rules colored_cell: no-numbers found
+2022-06-17 17:47:56.731616 load_game_rules colored_cell: value out of range
+2022-06-17 17:47:56.731673 load_game_rules colored_cell: value out of range
+2022-06-17 17:47:56.731682 load_game_rules colored_cell: value out of range
+2022-06-17 17:47:56.731718 load_game_rules colored_cell: value out of range
+2022-06-17 17:47:56.732097 load_game_rules loaded_cell: incorrect number of ';' 
+2022-06-17 17:47:56.733522 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 17:47:56.733929 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 17:49:09.711357 load_game_rules colored_cell: no-numbers found
+2022-06-17 17:49:09.711400 load_game_rules colored_cell: value out of range
+2022-06-17 17:49:09.711459 load_game_rules colored_cell: value out of range
+2022-06-17 17:49:09.711467 load_game_rules colored_cell: value out of range
+2022-06-17 17:49:09.711492 load_game_rules colored_cell: value out of range
+2022-06-17 17:49:09.712868 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 17:49:09.713116 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 17:49:32.627857 load_game_rules colored_cell: no-numbers found
+2022-06-17 17:49:32.627944 load_game_rules colored_cell: value out of range
+2022-06-17 17:49:32.628028 load_game_rules colored_cell: value out of range
+2022-06-17 17:49:32.628044 load_game_rules colored_cell: value out of range
+2022-06-17 17:49:32.628085 load_game_rules colored_cell: value out of range
+2022-06-17 17:49:32.628586 load_game_rules loaded_cell: incorrect number of ';' 
+2022-06-17 17:49:32.630295 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 17:49:32.630658 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 17:49:41.207089 load_game_rules colored_cell: no-numbers found
+2022-06-17 17:49:41.207163 load_game_rules colored_cell: value out of range
+2022-06-17 17:49:41.207258 load_game_rules colored_cell: value out of range
+2022-06-17 17:49:41.207268 load_game_rules colored_cell: value out of range
+2022-06-17 17:49:41.207312 load_game_rules colored_cell: value out of range
+2022-06-17 17:49:41.207525 load_game_rules loaded_cell: incorrect number of ';' 
+2022-06-17 17:49:41.208599 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 17:49:41.208887 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 17:51:52.259257 load_game_rules colored_cell: no-numbers found
+2022-06-17 17:51:52.259303 load_game_rules colored_cell: value out of range
+2022-06-17 17:51:52.259352 load_game_rules colored_cell: value out of range
+2022-06-17 17:51:52.259358 load_game_rules colored_cell: value out of range
+2022-06-17 17:51:52.259382 load_game_rules colored_cell: value out of range
+2022-06-17 17:51:52.259596 load_game_rules loaded_cell: value out of range
+2022-06-17 17:51:52.260569 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 17:51:52.260779 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 17:53:20.949298 log new session created
+2022-06-17 17:53:27.834380 load_game_rules colored_cell: no-numbers found
+2022-06-17 17:53:27.834481 load_game_rules colored_cell: value out of range
+2022-06-17 17:53:27.834543 load_game_rules colored_cell: value out of range
+2022-06-17 17:53:27.834551 load_game_rules colored_cell: value out of range
+2022-06-17 17:53:27.834581 load_game_rules colored_cell: value out of range
+2022-06-17 17:53:27.835060 load_game_rules loaded_cell: value out of range
+2022-06-17 17:53:27.836537 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 17:53:27.836949 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 17:53:34.708801 load_game_rules colored_cell: no-numbers found
+2022-06-17 17:53:34.708852 load_game_rules colored_cell: value out of range
+2022-06-17 17:53:34.708897 load_game_rules colored_cell: value out of range
+2022-06-17 17:53:34.708903 load_game_rules colored_cell: value out of range
+2022-06-17 17:53:34.708926 load_game_rules colored_cell: value out of range
+2022-06-17 17:53:34.709130 load_game_rules loaded_cell: value out of range
+2022-06-17 17:53:34.710086 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 17:53:34.710304 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 17:56:10.137438 load_game_rules colored_cell: no-numbers found
+2022-06-17 17:56:10.137485 load_game_rules colored_cell: value out of range
+2022-06-17 17:56:10.137534 load_game_rules colored_cell: value out of range
+2022-06-17 17:56:10.137540 load_game_rules colored_cell: value out of range
+2022-06-17 17:56:10.137565 load_game_rules colored_cell: value out of range
+2022-06-17 17:56:10.137783 load_game_rules loaded_cell: value out of range
+2022-06-17 17:56:10.138726 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 17:56:10.138931 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 17:56:17.733001 load_game_rules colored_cell: no-numbers found
+2022-06-17 17:56:17.733085 load_game_rules colored_cell: value out of range
+2022-06-17 17:56:17.733148 load_game_rules colored_cell: value out of range
+2022-06-17 17:56:17.733157 load_game_rules colored_cell: value out of range
+2022-06-17 17:56:17.733189 load_game_rules colored_cell: value out of range
+2022-06-17 17:56:17.733557 load_game_rules loaded_cell: value out of range
+2022-06-17 17:56:17.733588 load_game_rules loaded_cell: value out of range
+2022-06-17 17:56:17.735212 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 17:56:17.735630 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 17:56:24.763951 load_game_rules colored_cell: no-numbers found
+2022-06-17 17:56:24.763994 load_game_rules colored_cell: value out of range
+2022-06-17 17:56:24.764044 load_game_rules colored_cell: value out of range
+2022-06-17 17:56:24.764050 load_game_rules colored_cell: value out of range
+2022-06-17 17:56:24.764074 load_game_rules colored_cell: value out of range
+2022-06-17 17:56:24.765324 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 17:56:24.765576 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 17:56:42.011482 load_game_rules colored_cell: no-numbers found
+2022-06-17 17:56:42.011529 load_game_rules colored_cell: value out of range
+2022-06-17 17:56:42.011577 load_game_rules colored_cell: value out of range
+2022-06-17 17:56:42.011583 load_game_rules colored_cell: value out of range
+2022-06-17 17:56:42.011606 load_game_rules colored_cell: value out of range
+2022-06-17 17:56:42.012799 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 17:56:42.013035 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 17:57:11.761959 load_game_rules colored_cell: no-numbers found
+2022-06-17 17:57:11.762013 load_game_rules colored_cell: value out of range
+2022-06-17 17:57:11.762068 load_game_rules colored_cell: value out of range
+2022-06-17 17:57:11.762075 load_game_rules colored_cell: value out of range
+2022-06-17 17:57:11.762101 load_game_rules colored_cell: value out of range
+2022-06-17 17:57:11.764110 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 17:57:11.764541 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 17:57:30.171176 load_game_rules colored_cell: no-numbers found
+2022-06-17 17:57:30.171222 load_game_rules colored_cell: value out of range
+2022-06-17 17:57:30.171266 load_game_rules colored_cell: value out of range
+2022-06-17 17:57:30.171272 load_game_rules colored_cell: value out of range
+2022-06-17 17:57:30.171294 load_game_rules colored_cell: value out of range
+2022-06-17 17:57:30.171561 load_game_rules loaded_cell: filepath does not exist
+2022-06-17 17:57:30.172565 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 17:57:30.172804 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 17:57:34.997391 load_game_rules colored_cell: no-numbers found
+2022-06-17 17:57:34.997441 load_game_rules colored_cell: value out of range
+2022-06-17 17:57:34.997495 load_game_rules colored_cell: value out of range
+2022-06-17 17:57:34.997503 load_game_rules colored_cell: value out of range
+2022-06-17 17:57:34.997530 load_game_rules colored_cell: value out of range
+2022-06-17 17:57:34.998790 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 17:57:34.999019 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 17:57:42.776753 load_game_rules colored_cell: no-numbers found
+2022-06-17 17:57:42.776883 load_game_rules colored_cell: value out of range
+2022-06-17 17:57:42.777034 load_game_rules colored_cell: value out of range
+2022-06-17 17:57:42.777053 load_game_rules colored_cell: value out of range
+2022-06-17 17:57:42.777094 load_game_rules colored_cell: value out of range
+2022-06-17 17:57:42.777500 load_game_rules loaded_cell: no-numbers found
+2022-06-17 17:57:42.778980 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 17:57:42.779321 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 17:57:54.404779 load_game_rules colored_cell: no-numbers found
+2022-06-17 17:57:54.404957 load_game_rules colored_cell: value out of range
+2022-06-17 17:57:54.405090 load_game_rules colored_cell: value out of range
+2022-06-17 17:57:54.405112 load_game_rules colored_cell: value out of range
+2022-06-17 17:57:54.405164 load_game_rules colored_cell: value out of range
+2022-06-17 17:57:54.405581 load_game_rules loaded_cell: '=' absent
+2022-06-17 17:57:54.406593 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 17:57:54.406812 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 17:58:03.274297 load_game_rules colored_cell: no-numbers found
+2022-06-17 17:58:03.274371 load_game_rules colored_cell: value out of range
+2022-06-17 17:58:03.274443 load_game_rules colored_cell: value out of range
+2022-06-17 17:58:03.274457 load_game_rules colored_cell: value out of range
+2022-06-17 17:58:03.274499 load_game_rules colored_cell: value out of range
+2022-06-17 17:58:03.274755 load_game_rules loaded_cell: '=' absent
+2022-06-17 17:58:03.274837 load_game_rules loaded_cell: no-numbers found
+2022-06-17 17:58:03.276438 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 17:58:03.276916 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 17:58:24.883516 load_game_rules colored_cell: no-numbers found
+2022-06-17 17:58:24.883635 load_game_rules colored_cell: value out of range
+2022-06-17 17:58:24.883727 load_game_rules colored_cell: value out of range
+2022-06-17 17:58:24.883747 load_game_rules colored_cell: value out of range
+2022-06-17 17:58:24.883798 load_game_rules colored_cell: value out of range
+2022-06-17 17:58:24.885272 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 17:58:24.885482 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 17:58:31.070169 load_game_rules colored_cell: no-numbers found
+2022-06-17 17:58:31.070306 load_game_rules colored_cell: value out of range
+2022-06-17 17:58:31.070416 load_game_rules colored_cell: value out of range
+2022-06-17 17:58:31.071555 load_game_rules colored_cell: value out of range
+2022-06-17 17:58:31.071651 load_game_rules colored_cell: value out of range
+2022-06-17 17:58:31.072882 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 17:58:31.073116 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 17:58:40.835286 load_game_rules colored_cell: no-numbers found
+2022-06-17 17:58:40.835328 load_game_rules colored_cell: value out of range
+2022-06-17 17:58:40.835379 load_game_rules colored_cell: value out of range
+2022-06-17 17:58:40.835385 load_game_rules colored_cell: value out of range
+2022-06-17 17:58:40.835411 load_game_rules colored_cell: value out of range
+2022-06-17 17:58:40.835605 load_game_rules loaded_cell: value out of range
+2022-06-17 17:58:40.836592 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 17:58:40.836797 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 17:58:57.431127 load_game_rules colored_cell: no-numbers found
+2022-06-17 17:58:57.431170 load_game_rules colored_cell: value out of range
+2022-06-17 17:58:57.431219 load_game_rules colored_cell: value out of range
+2022-06-17 17:58:57.431225 load_game_rules colored_cell: value out of range
+2022-06-17 17:58:57.431251 load_game_rules colored_cell: value out of range
+2022-06-17 17:58:57.431440 load_game_rules loaded_cell: value out of range
+2022-06-17 17:58:57.432395 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 17:58:57.432617 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 17:59:02.839126 load_game_rules colored_cell: no-numbers found
+2022-06-17 17:59:02.839252 load_game_rules colored_cell: value out of range
+2022-06-17 17:59:02.839353 load_game_rules colored_cell: value out of range
+2022-06-17 17:59:02.839370 load_game_rules colored_cell: value out of range
+2022-06-17 17:59:02.839422 load_game_rules colored_cell: value out of range
+2022-06-17 17:59:02.841356 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 17:59:02.841585 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 17:59:08.402865 load_game_rules colored_cell: no-numbers found
+2022-06-17 17:59:08.402903 load_game_rules colored_cell: value out of range
+2022-06-17 17:59:08.402948 load_game_rules colored_cell: value out of range
+2022-06-17 17:59:08.402954 load_game_rules colored_cell: value out of range
+2022-06-17 17:59:08.402978 load_game_rules colored_cell: value out of range
+2022-06-17 17:59:08.404666 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 17:59:08.405083 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 17:59:13.742426 load_game_rules colored_cell: no-numbers found
+2022-06-17 17:59:13.742529 load_game_rules colored_cell: value out of range
+2022-06-17 17:59:13.742607 load_game_rules colored_cell: value out of range
+2022-06-17 17:59:13.742619 load_game_rules colored_cell: value out of range
+2022-06-17 17:59:13.742668 load_game_rules colored_cell: value out of range
+2022-06-17 17:59:13.743080 load_game_rules loaded_cell: value out of range
+2022-06-17 17:59:13.744554 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 17:59:13.745020 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 17:59:18.037253 log log closed correctly
+2022-06-17 17:59:28.036370 log new session created
+2022-06-17 17:59:35.012355 load_game_rules colored_cell: no-numbers found
+2022-06-17 17:59:35.012404 load_game_rules colored_cell: value out of range
+2022-06-17 17:59:35.012452 load_game_rules colored_cell: value out of range
+2022-06-17 17:59:35.012458 load_game_rules colored_cell: value out of range
+2022-06-17 17:59:35.012482 load_game_rules colored_cell: value out of range
+2022-06-17 17:59:35.012667 load_game_rules loaded_cell: value out of range
+2022-06-17 17:59:35.013609 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 17:59:35.013961 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 17:59:40.350955 load_game_rules colored_cell: no-numbers found
+2022-06-17 17:59:40.351031 load_game_rules colored_cell: '=' absent
+2022-06-17 17:59:40.351122 load_game_rules colored_cell: value out of range
+2022-06-17 17:59:40.351138 load_game_rules colored_cell: value out of range
+2022-06-17 17:59:40.351187 load_game_rules colored_cell: value out of range
+2022-06-17 17:59:40.351717 load_game_rules loaded_cell: value out of range
+2022-06-17 17:59:40.353529 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 17:59:40.354036 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 17:59:50.615049 log log closed correctly
+2022-06-17 18:19:49.234624 log new session created
+2022-06-17 18:19:56.427786 load_game_rules colored_cell: no-numbers found
+2022-06-17 18:19:56.427821 load_game_rules colored_cell: '=' absent
+2022-06-17 18:19:56.427880 load_game_rules colored_cell: value out of range
+2022-06-17 18:19:56.427887 load_game_rules colored_cell: value out of range
+2022-06-17 18:19:56.427914 load_game_rules colored_cell: value out of range
+2022-06-17 18:19:56.428649 load_game_rules loaded_cell: value out of range
+2022-06-17 18:19:56.429888 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 18:19:56.430142 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 18:20:26.758468 load_game_rules colored_cell: no-numbers found
+2022-06-17 18:20:26.758492 load_game_rules colored_cell: '=' absent
+2022-06-17 18:20:26.758540 load_game_rules colored_cell: value out of range
+2022-06-17 18:20:26.758546 load_game_rules colored_cell: value out of range
+2022-06-17 18:20:26.758570 load_game_rules colored_cell: value out of range
+2022-06-17 18:20:26.758767 load_game_rules loaded_cell: value out of range
+2022-06-17 18:20:26.759735 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 18:20:26.759952 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 18:20:38.245367 log log closed correctly
+2022-06-17 18:20:45.857696 log new session created
+2022-06-17 18:20:52.693063 load_game_rules colored_cell: no-numbers found
+2022-06-17 18:20:52.693094 load_game_rules colored_cell: '=' absent
+2022-06-17 18:20:52.693147 load_game_rules colored_cell: value out of range
+2022-06-17 18:20:52.693154 load_game_rules colored_cell: value out of range
+2022-06-17 18:20:52.693178 load_game_rules colored_cell: value out of range
+2022-06-17 18:20:52.693406 load_game_rules loaded_cell: value out of range
+2022-06-17 18:20:52.694910 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 18:20:52.695288 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 18:21:00.307937 load_game_rules colored_cell: no-numbers found
+2022-06-17 18:21:00.307993 load_game_rules colored_cell: '=' absent
+2022-06-17 18:21:00.308066 load_game_rules colored_cell: value out of range
+2022-06-17 18:21:00.308074 load_game_rules colored_cell: value out of range
+2022-06-17 18:21:00.308100 load_game_rules colored_cell: value out of range
+2022-06-17 18:21:00.308423 load_game_rules loaded_cell: value out of range
+2022-06-17 18:21:00.309540 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 18:21:00.309790 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 18:21:08.673187 log log closed correctly
+2022-06-17 18:21:54.733786 log new session created
+2022-06-17 18:22:02.910564 load_game_rules colored_cell: no-numbers found
+2022-06-17 18:22:02.910603 load_game_rules colored_cell: '=' absent
+2022-06-17 18:22:02.910655 load_game_rules colored_cell: value out of range
+2022-06-17 18:22:02.910661 load_game_rules colored_cell: value out of range
+2022-06-17 18:22:02.910686 load_game_rules colored_cell: value out of range
+2022-06-17 18:22:02.910922 load_game_rules loaded_cell: value out of range
+2022-06-17 18:22:02.912243 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 18:22:02.912692 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 18:22:20.478545 load_game_rules colored_cell: no-numbers found
+2022-06-17 18:22:20.478585 load_game_rules colored_cell: '=' absent
+2022-06-17 18:22:20.478633 load_game_rules colored_cell: value out of range
+2022-06-17 18:22:20.478640 load_game_rules colored_cell: value out of range
+2022-06-17 18:22:20.478664 load_game_rules colored_cell: value out of range
+2022-06-17 18:22:20.479900 load_game_rules tn_directs -['9'] : value out of range
+2022-06-17 18:22:20.480146 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-17 18:22:26.311489 log log closed correctly
+2022-06-18 08:52:10.580634 log new session created
+2022-06-18 08:52:21.189756 load_game_rules colored_cell: no-numbers found
+2022-06-18 08:52:21.189822 load_game_rules colored_cell: '=' absent
+2022-06-18 08:52:21.189912 load_game_rules colored_cell: value out of range
+2022-06-18 08:52:21.189923 load_game_rules colored_cell: value out of range
+2022-06-18 08:52:21.189961 load_game_rules colored_cell: value out of range
+2022-06-18 08:52:21.193490 load_game_rules tn_directs -['9'] : value out of range
+2022-06-18 08:52:21.193837 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-18 08:52:53.668652 log log closed correctly
+2022-06-18 08:52:58.431653 log new session created
+2022-06-18 08:53:08.104600 load_game_rules colored_cell: no-numbers found
+2022-06-18 08:53:08.104638 load_game_rules colored_cell: '=' absent
+2022-06-18 08:53:08.104694 load_game_rules colored_cell: value out of range
+2022-06-18 08:53:08.104702 load_game_rules colored_cell: value out of range
+2022-06-18 08:53:08.104729 load_game_rules colored_cell: value out of range
+2022-06-18 08:53:08.105907 load_game_rules tn_directs -['9'] : value out of range
+2022-06-18 08:53:08.106135 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-18 08:57:31.527447 log log closed correctly
+2022-06-18 08:57:38.005785 log new session created
+2022-06-18 08:57:45.694678 load_game_rules colored_cell: no-numbers found
+2022-06-18 08:57:45.694778 load_game_rules colored_cell: '=' absent
+2022-06-18 08:57:45.694918 load_game_rules colored_cell: value out of range
+2022-06-18 08:57:45.694941 load_game_rules colored_cell: value out of range
+2022-06-18 08:57:45.695014 load_game_rules colored_cell: value out of range
+2022-06-18 08:57:45.697276 load_game_rules tn_directs -['9'] : value out of range
+2022-06-18 08:57:45.697772 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-18 08:59:19.306796 log log closed correctly
+2022-06-18 08:59:34.672465 log new session created
+2022-06-18 08:59:54.562334 load_game_rules colored_cell: no-numbers found
+2022-06-18 08:59:54.562363 load_game_rules colored_cell: '=' absent
+2022-06-18 08:59:54.562424 load_game_rules colored_cell: value out of range
+2022-06-18 08:59:54.562432 load_game_rules colored_cell: value out of range
+2022-06-18 08:59:54.562458 load_game_rules colored_cell: value out of range
+2022-06-18 08:59:54.563621 load_game_rules tn_directs -['9'] : value out of range
+2022-06-18 08:59:54.563855 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-18 09:00:39.030731 log new session created
+2022-06-18 09:00:45.853050 load_game_rules colored_cell: no-numbers found
+2022-06-18 09:00:45.853135 load_game_rules colored_cell: '=' absent
+2022-06-18 09:00:45.853300 load_game_rules colored_cell: value out of range
+2022-06-18 09:00:45.853331 load_game_rules colored_cell: value out of range
+2022-06-18 09:00:45.853431 load_game_rules colored_cell: value out of range
+2022-06-18 09:00:45.856985 load_game_rules tn_directs -['9'] : value out of range
+2022-06-18 09:00:45.857551 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-18 09:03:34.036308 log new session created
+2022-06-18 09:03:41.116103 load_game_rules colored_cell: no-numbers found
+2022-06-18 09:03:41.116148 load_game_rules colored_cell: '=' absent
+2022-06-18 09:03:41.116227 load_game_rules colored_cell: value out of range
+2022-06-18 09:03:41.116238 load_game_rules colored_cell: value out of range
+2022-06-18 09:03:41.116274 load_game_rules colored_cell: value out of range
+2022-06-18 09:03:41.118408 load_game_rules tn_directs -['9'] : value out of range
+2022-06-18 09:03:41.118990 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-18 09:15:28.722573 log log closed correctly
+2022-06-18 09:27:18.301361 log new session created
+2022-06-18 09:28:43.352256 load_game_rules colored_cell: no-numbers found
+2022-06-18 09:28:43.352293 load_game_rules colored_cell: '=' absent
+2022-06-18 09:28:43.352358 load_game_rules colored_cell: value out of range
+2022-06-18 09:28:43.352366 load_game_rules colored_cell: value out of range
+2022-06-18 09:28:43.352403 load_game_rules colored_cell: value out of range
+2022-06-18 09:28:43.354595 load_game_rules tn_directs -['9'] : value out of range
+2022-06-18 09:28:43.355010 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-18 09:29:07.302251 log log closed correctly
+2022-06-18 09:52:32.964832 log new session created
+2022-06-18 09:52:40.690046 load_game_rules colored_cell: no-numbers found
+2022-06-18 09:52:40.690098 load_game_rules colored_cell: '=' absent
+2022-06-18 09:52:40.690155 load_game_rules colored_cell: value out of range
+2022-06-18 09:52:40.690163 load_game_rules colored_cell: value out of range
+2022-06-18 09:52:40.690190 load_game_rules colored_cell: value out of range
+2022-06-18 09:52:40.691417 load_game_rules tn_directs -['9'] : value out of range
+2022-06-18 09:52:40.691649 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-18 10:38:27.527406 log new session created
+2022-06-18 10:38:38.678695 load_game_rules colored_cell: no-numbers found
+2022-06-18 10:38:38.678774 load_game_rules colored_cell: '=' absent
+2022-06-18 10:38:38.678857 load_game_rules colored_cell: value out of range
+2022-06-18 10:38:38.678870 load_game_rules colored_cell: value out of range
+2022-06-18 10:38:38.678902 load_game_rules colored_cell: value out of range
+2022-06-18 10:38:38.680380 load_game_rules tn_directs -['9'] : value out of range
+2022-06-18 10:38:38.680605 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-18 10:39:01.735037 load_game_rules colored_cell: no-numbers found
+2022-06-18 10:39:01.735063 load_game_rules colored_cell: '=' absent
+2022-06-18 10:39:01.735104 load_game_rules colored_cell: value out of range
+2022-06-18 10:39:01.735109 load_game_rules colored_cell: value out of range
+2022-06-18 10:39:01.735130 load_game_rules colored_cell: value out of range
+2022-06-18 10:39:01.736073 load_game_rules tn_directs -['9'] : value out of range
+2022-06-18 10:39:01.736289 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-18 10:41:13.337957 log log closed correctly
+2022-06-18 10:41:18.130696 log new session created
+2022-06-18 10:41:31.225560 load_game_rules colored_cell: no-numbers found
+2022-06-18 10:41:31.225585 load_game_rules colored_cell: '=' absent
+2022-06-18 10:41:31.225630 load_game_rules colored_cell: value out of range
+2022-06-18 10:41:31.225636 load_game_rules colored_cell: value out of range
+2022-06-18 10:41:31.225657 load_game_rules colored_cell: value out of range
+2022-06-18 10:41:31.227780 load_game_rules tn_directs -['9'] : value out of range
+2022-06-18 10:41:31.228044 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-18 10:41:42.993337 log log closed correctly
+2022-06-18 10:41:47.946324 log new session created
+2022-06-18 10:41:55.779893 load_game_rules colored_cell: no-numbers found
+2022-06-18 10:41:55.779928 load_game_rules colored_cell: '=' absent
+2022-06-18 10:41:55.779993 load_game_rules colored_cell: value out of range
+2022-06-18 10:41:55.780002 load_game_rules colored_cell: value out of range
+2022-06-18 10:41:55.780032 load_game_rules colored_cell: value out of range
+2022-06-18 10:41:55.781804 load_game_rules tn_directs -['9'] : value out of range
+2022-06-18 10:41:55.782159 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-18 10:42:38.526868 load_game_rules colored_cell: no-numbers found
+2022-06-18 10:42:38.526901 load_game_rules colored_cell: '=' absent
+2022-06-18 10:42:38.526947 load_game_rules colored_cell: value out of range
+2022-06-18 10:42:38.526953 load_game_rules colored_cell: value out of range
+2022-06-18 10:42:38.526976 load_game_rules colored_cell: value out of range
+2022-06-18 10:42:38.528084 load_game_rules tn_directs -['9'] : value out of range
+2022-06-18 10:42:38.528469 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-18 10:44:21.096910 log log closed correctly
+2022-06-18 10:44:24.618877 log new session created
+2022-06-18 10:44:30.773040 load_game_rules colored_cell: no-numbers found
+2022-06-18 10:44:30.773067 load_game_rules colored_cell: '=' absent
+2022-06-18 10:44:30.773117 load_game_rules colored_cell: value out of range
+2022-06-18 10:44:30.773123 load_game_rules colored_cell: value out of range
+2022-06-18 10:44:30.773147 load_game_rules colored_cell: value out of range
+2022-06-18 10:44:30.774231 load_game_rules tn_directs -['9'] : value out of range
+2022-06-18 10:44:30.774442 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-18 10:45:07.360501 log new session created
+2022-06-18 10:45:14.496865 load_game_rules colored_cell: no-numbers found
+2022-06-18 10:45:14.496893 load_game_rules colored_cell: '=' absent
+2022-06-18 10:45:14.496945 load_game_rules colored_cell: value out of range
+2022-06-18 10:45:14.496952 load_game_rules colored_cell: value out of range
+2022-06-18 10:45:14.496977 load_game_rules colored_cell: value out of range
+2022-06-18 10:45:14.498134 load_game_rules tn_directs -['9'] : value out of range
+2022-06-18 10:45:14.498345 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-18 10:46:26.974453 load_game_rules colored_cell: no-numbers found
+2022-06-18 10:46:26.974479 load_game_rules colored_cell: '=' absent
+2022-06-18 10:46:26.974524 load_game_rules colored_cell: value out of range
+2022-06-18 10:46:26.974530 load_game_rules colored_cell: value out of range
+2022-06-18 10:46:26.974553 load_game_rules colored_cell: value out of range
+2022-06-18 10:46:26.975028 load_game_rules gm_brd_sp_add -['11', '8', '3'] : value width out of range
+2022-06-18 10:46:26.975602 load_game_rules tn_directs -['9'] : value out of range
+2022-06-18 10:46:26.975760 load_game_rules win_cond_pos - ['11', '1', '3'] : value out of range
+2022-06-18 10:51:51.863321 log log closed correctly
+2022-06-18 10:51:56.718366 log new session created
+2022-06-18 10:52:03.468570 load_game_rules colored_cell: no-numbers found
+2022-06-18 10:52:03.468607 load_game_rules colored_cell: '=' absent
+2022-06-18 10:52:03.468660 load_game_rules colored_cell: value out of range
+2022-06-18 10:52:03.468667 load_game_rules colored_cell: value out of range
+2022-06-18 10:52:03.468710 load_game_rules colored_cell: value out of range
+2022-06-18 10:52:03.469484 load_game_rules gm_brd_sp_add -['11', '8', '3'] : value width out of range
+2022-06-18 10:52:03.470897 load_game_rules tn_directs -['9'] : value out of range
+2022-06-18 10:52:03.471295 load_game_rules win_cond_pos - ['11', '1', '3'] : value out of range
+2022-06-18 10:52:22.039302 load_game_rules colored_cell: no-numbers found
+2022-06-18 10:52:22.039328 load_game_rules colored_cell: '=' absent
+2022-06-18 10:52:22.039370 load_game_rules colored_cell: value out of range
+2022-06-18 10:52:22.039375 load_game_rules colored_cell: value out of range
+2022-06-18 10:52:22.039397 load_game_rules colored_cell: value out of range
+2022-06-18 10:52:22.039868 load_game_rules gm_brd_sp_add -['11', '8', '3'] : value width out of range
+2022-06-18 10:52:22.040440 load_game_rules tn_directs -['9'] : value out of range
+2022-06-18 10:52:22.040622 load_game_rules win_cond_pos - ['11', '1', '3'] : value out of range
+2022-06-18 10:52:32.379936 load_game_rules colored_cell: no-numbers found
+2022-06-18 10:52:32.379966 load_game_rules colored_cell: '=' absent
+2022-06-18 10:52:32.380009 load_game_rules colored_cell: value out of range
+2022-06-18 10:52:32.380015 load_game_rules colored_cell: value out of range
+2022-06-18 10:52:32.380038 load_game_rules colored_cell: value out of range
+2022-06-18 10:52:32.380493 load_game_rules gm_brd_sp_add -['11', '8', '3'] : value width out of range
+2022-06-18 10:52:32.381050 load_game_rules tn_directs -['9'] : value out of range
+2022-06-18 10:52:32.381206 load_game_rules win_cond_pos - ['11', '1', '3'] : value out of range
+2022-06-18 10:52:37.431193 load_game_rules colored_cell: no-numbers found
+2022-06-18 10:52:37.431237 load_game_rules colored_cell: '=' absent
+2022-06-18 10:52:37.431322 load_game_rules colored_cell: value out of range
+2022-06-18 10:52:37.431330 load_game_rules colored_cell: value out of range
+2022-06-18 10:52:37.431356 load_game_rules colored_cell: value out of range
+2022-06-18 10:52:37.431807 load_game_rules gm_brd_sp_add -['11', '8', '3'] : value width out of range
+2022-06-18 10:52:37.432337 load_game_rules tn_directs -['9'] : value out of range
+2022-06-18 10:52:37.432487 load_game_rules win_cond_pos - ['11', '1', '3'] : value out of range
+2022-06-18 10:53:03.133023 load_game_rules colored_cell: no-numbers found
+2022-06-18 10:53:03.133045 load_game_rules colored_cell: '=' absent
+2022-06-18 10:53:03.133068 load_game_rules colored_cell: value out of range
+2022-06-18 10:53:03.133091 load_game_rules colored_cell: value out of range
+2022-06-18 10:53:03.133096 load_game_rules colored_cell: value out of range
+2022-06-18 10:53:03.133117 load_game_rules colored_cell: value out of range
+2022-06-18 10:53:03.133188 load_game_rules loaded_cell: value out of range
+2022-06-18 10:53:03.133489 load_game_rules game_brd_add -['7', '8', '3'] : value out of range
+2022-06-18 10:53:03.133502 load_game_rules game_brd_add -['8', '8', '3'] : value out of range
+2022-06-18 10:53:03.133518 load_game_rules game_brd_add -['7', '7', '4'] : value out of range
+2022-06-18 10:53:03.133567 load_game_rules gm_brd_sp_add -['11', '8', '3'] : value width out of range
+2022-06-18 10:53:03.134091 load_game_rules tn_directs -['9'] : value out of range
+2022-06-18 10:53:03.134236 load_game_rules win_cond_pos - ['11', '1', '3'] : value out of range
+2022-06-18 10:53:03.134248 load_game_rules win_cond_pos - ['10', '7', '4'] : value out of range
+2022-06-18 10:53:15.839070 load_game_rules colored_cell: no-numbers found
+2022-06-18 10:53:15.839093 load_game_rules colored_cell: '=' absent
+2022-06-18 10:53:15.839137 load_game_rules colored_cell: value out of range
+2022-06-18 10:53:15.839143 load_game_rules colored_cell: value out of range
+2022-06-18 10:53:15.839165 load_game_rules colored_cell: value out of range
+2022-06-18 10:53:15.840363 load_game_rules tn_directs -['9'] : value out of range
+2022-06-18 10:53:15.840666 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-18 10:53:48.757566 load_game_rules colored_cell: no-numbers found
+2022-06-18 10:53:48.757595 load_game_rules colored_cell: '=' absent
+2022-06-18 10:53:48.757646 load_game_rules colored_cell: value out of range
+2022-06-18 10:53:48.757653 load_game_rules colored_cell: value out of range
+2022-06-18 10:53:48.757678 load_game_rules colored_cell: value out of range
+2022-06-18 10:53:48.758814 load_game_rules tn_directs -['9'] : value out of range
+2022-06-18 10:53:48.759044 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-18 10:53:57.765716 load_game_rules colored_cell: no-numbers found
+2022-06-18 10:53:57.765744 load_game_rules colored_cell: '=' absent
+2022-06-18 10:53:57.765798 load_game_rules colored_cell: value out of range
+2022-06-18 10:53:57.765805 load_game_rules colored_cell: value out of range
+2022-06-18 10:53:57.765843 load_game_rules colored_cell: value out of range
+2022-06-18 10:53:57.767136 load_game_rules tn_directs -['9'] : value out of range
+2022-06-18 10:53:57.767433 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-18 10:54:17.271768 load_game_rules colored_cell: no-numbers found
+2022-06-18 10:54:17.271792 load_game_rules colored_cell: '=' absent
+2022-06-18 10:54:17.271838 load_game_rules colored_cell: value out of range
+2022-06-18 10:54:17.271844 load_game_rules colored_cell: value out of range
+2022-06-18 10:54:17.271868 load_game_rules colored_cell: value out of range
+2022-06-18 10:54:17.273126 load_game_rules tn_directs -['9'] : value out of range
+2022-06-18 10:54:17.273609 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-18 10:54:22.959414 load_game_rules colored_cell: no-numbers found
+2022-06-18 10:54:22.959464 load_game_rules colored_cell: '=' absent
+2022-06-18 10:54:22.959546 load_game_rules colored_cell: value out of range
+2022-06-18 10:54:22.959558 load_game_rules colored_cell: value out of range
+2022-06-18 10:54:22.959596 load_game_rules colored_cell: value out of range
+2022-06-18 10:54:22.961507 load_game_rules tn_directs -['9'] : value out of range
+2022-06-18 10:54:22.962015 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-18 10:54:45.340806 load_game_rules colored_cell: no-numbers found
+2022-06-18 10:54:45.340837 load_game_rules colored_cell: '=' absent
+2022-06-18 10:54:45.340902 load_game_rules colored_cell: value out of range
+2022-06-18 10:54:45.340908 load_game_rules colored_cell: value out of range
+2022-06-18 10:54:45.340933 load_game_rules colored_cell: value out of range
+2022-06-18 10:54:45.342026 load_game_rules tn_directs -['9'] : value out of range
+2022-06-18 10:54:45.342236 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-18 10:55:04.800059 load_game_rules colored_cell: no-numbers found
+2022-06-18 10:55:04.800086 load_game_rules colored_cell: '=' absent
+2022-06-18 10:55:04.800135 load_game_rules colored_cell: value out of range
+2022-06-18 10:55:04.800142 load_game_rules colored_cell: value out of range
+2022-06-18 10:55:04.800171 load_game_rules colored_cell: value out of range
+2022-06-18 10:55:04.801289 load_game_rules tn_directs -['9'] : value out of range
+2022-06-18 10:55:04.801514 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-18 10:55:12.130226 load_game_rules colored_cell: no-numbers found
+2022-06-18 10:55:12.130251 load_game_rules colored_cell: '=' absent
+2022-06-18 10:55:12.130302 load_game_rules colored_cell: value out of range
+2022-06-18 10:55:12.130309 load_game_rules colored_cell: value out of range
+2022-06-18 10:55:12.130336 load_game_rules colored_cell: value out of range
+2022-06-18 10:55:12.132078 load_game_rules tn_directs -['9'] : value out of range
+2022-06-18 10:55:12.132619 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-18 10:55:19.361257 load_game_rules GB_SECOND_COLOR: ';' absent
+2022-06-18 10:55:19.361369 load_game_rules colored_cell: no-numbers found
+2022-06-18 10:55:19.361380 load_game_rules colored_cell: '=' absent
+2022-06-18 10:55:19.361423 load_game_rules colored_cell: value out of range
+2022-06-18 10:55:19.361429 load_game_rules colored_cell: value out of range
+2022-06-18 10:55:19.361452 load_game_rules colored_cell: value out of range
+2022-06-18 10:55:19.362969 load_game_rules tn_directs -['9'] : value out of range
+2022-06-18 10:55:19.363334 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-18 10:55:46.280440 load_game_rules colored_cell: no-numbers found
+2022-06-18 10:55:46.280466 load_game_rules colored_cell: '=' absent
+2022-06-18 10:55:46.280517 load_game_rules colored_cell: value out of range
+2022-06-18 10:55:46.280524 load_game_rules colored_cell: value out of range
+2022-06-18 10:55:46.280553 load_game_rules colored_cell: value out of range
+2022-06-18 10:55:46.281852 load_game_rules tn_directs -['9'] : value out of range
+2022-06-18 10:55:46.282095 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-18 10:55:53.612415 load_game_rules colored_cell: no-numbers found
+2022-06-18 10:55:53.612443 load_game_rules colored_cell: '=' absent
+2022-06-18 10:55:53.612492 load_game_rules colored_cell: value out of range
+2022-06-18 10:55:53.612499 load_game_rules colored_cell: value out of range
+2022-06-18 10:55:53.612524 load_game_rules colored_cell: value out of range
+2022-06-18 10:55:53.613645 load_game_rules tn_directs -['9'] : value out of range
+2022-06-18 10:55:53.613916 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-18 10:56:13.860808 load_game_rules colored_cell: no-numbers found
+2022-06-18 10:56:13.860833 load_game_rules colored_cell: '=' absent
+2022-06-18 10:56:13.860882 load_game_rules colored_cell: value out of range
+2022-06-18 10:56:13.860888 load_game_rules colored_cell: value out of range
+2022-06-18 10:56:13.860914 load_game_rules colored_cell: value out of range
+2022-06-18 10:56:13.862490 load_game_rules tn_directs -['9'] : value out of range
+2022-06-18 10:56:13.862903 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-18 10:56:23.071034 load_game_rules colored_cell: no-numbers found
+2022-06-18 10:56:23.071107 load_game_rules colored_cell: '=' absent
+2022-06-18 10:56:23.071186 load_game_rules colored_cell: value out of range
+2022-06-18 10:56:23.071198 load_game_rules colored_cell: value out of range
+2022-06-18 10:56:23.071234 load_game_rules colored_cell: value out of range
+2022-06-18 10:56:23.073147 load_game_rules tn_directs -['9'] : value out of range
+2022-06-18 10:56:23.073473 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-18 10:56:44.987845 load_game_rules colored_cell: no-numbers found
+2022-06-18 10:56:44.987874 load_game_rules colored_cell: '=' absent
+2022-06-18 10:56:44.987923 load_game_rules colored_cell: value out of range
+2022-06-18 10:56:44.987929 load_game_rules colored_cell: value out of range
+2022-06-18 10:56:44.987953 load_game_rules colored_cell: value out of range
+2022-06-18 10:56:44.989183 load_game_rules tn_directs -['9'] : value out of range
+2022-06-18 10:56:44.989437 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-18 10:56:51.923086 load_game_rules colored_cell: no-numbers found
+2022-06-18 10:56:51.923133 load_game_rules colored_cell: '=' absent
+2022-06-18 10:56:51.923192 load_game_rules colored_cell: value out of range
+2022-06-18 10:56:51.923200 load_game_rules colored_cell: value out of range
+2022-06-18 10:56:51.923235 load_game_rules colored_cell: value out of range
+2022-06-18 10:56:51.925119 load_game_rules tn_directs -['9'] : value out of range
+2022-06-18 10:56:51.925541 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-18 10:57:04.779763 load_game_rules GB_SECOND_COLOR: '=' absent
+2022-06-18 10:57:04.779925 load_game_rules colored_cell: no-numbers found
+2022-06-18 10:57:04.779939 load_game_rules colored_cell: '=' absent
+2022-06-18 10:57:04.779987 load_game_rules colored_cell: value out of range
+2022-06-18 10:57:04.779995 load_game_rules colored_cell: value out of range
+2022-06-18 10:57:04.780025 load_game_rules colored_cell: value out of range
+2022-06-18 10:57:04.781555 load_game_rules tn_directs -['9'] : value out of range
+2022-06-18 10:57:04.781868 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-18 10:57:14.887000 load_game_rules GB_SECOND_COLOR: no-numbers found
+2022-06-18 10:57:14.887304 load_game_rules colored_cell: no-numbers found
+2022-06-18 10:57:14.887333 load_game_rules colored_cell: '=' absent
+2022-06-18 10:57:14.887404 load_game_rules colored_cell: value out of range
+2022-06-18 10:57:14.887419 load_game_rules colored_cell: value out of range
+2022-06-18 10:57:14.887461 load_game_rules colored_cell: value out of range
+2022-06-18 10:57:14.889150 load_game_rules tn_directs -['9'] : value out of range
+2022-06-18 10:57:14.889469 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-18 11:04:00.999037 load_game_rules GB_SECOND_COLOR: no-numbers found
+2022-06-18 11:04:00.999243 load_game_rules colored_cell: no-numbers found
+2022-06-18 11:04:00.999261 load_game_rules colored_cell: '=' absent
+2022-06-18 11:04:00.999325 load_game_rules colored_cell: value out of range
+2022-06-18 11:04:00.999336 load_game_rules colored_cell: value out of range
+2022-06-18 11:04:00.999371 load_game_rules colored_cell: value out of range
+2022-06-18 11:04:01.001108 load_game_rules tn_directs -['9'] : value out of range
+2022-06-18 11:04:01.001477 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-18 11:04:08.793030 load_game_rules colored_cell: no-numbers found
+2022-06-18 11:04:08.793053 load_game_rules colored_cell: '=' absent
+2022-06-18 11:04:08.793097 load_game_rules colored_cell: value out of range
+2022-06-18 11:04:08.793103 load_game_rules colored_cell: value out of range
+2022-06-18 11:04:08.793125 load_game_rules colored_cell: value out of range
+2022-06-18 11:04:08.794089 load_game_rules tn_directs -['9'] : value out of range
+2022-06-18 11:04:08.794297 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-18 11:04:45.311618 load_game_rules GB_SECOND_COLOR: ';' absent
+2022-06-18 11:04:45.311852 load_game_rules colored_cell: no-numbers found
+2022-06-18 11:04:45.311864 load_game_rules colored_cell: '=' absent
+2022-06-18 11:04:45.311906 load_game_rules colored_cell: value out of range
+2022-06-18 11:04:45.311911 load_game_rules colored_cell: value out of range
+2022-06-18 11:04:45.311934 load_game_rules colored_cell: value out of range
+2022-06-18 11:04:45.313019 load_game_rules tn_directs -['9'] : value out of range
+2022-06-18 11:04:45.313257 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-18 11:04:52.933605 load_game_rules colored_cell: no-numbers found
+2022-06-18 11:04:52.933630 load_game_rules colored_cell: '=' absent
+2022-06-18 11:04:52.933677 load_game_rules colored_cell: value out of range
+2022-06-18 11:04:52.933685 load_game_rules colored_cell: value out of range
+2022-06-18 11:04:52.933710 load_game_rules colored_cell: value out of range
+2022-06-18 11:04:52.934846 load_game_rules tn_directs -['9'] : value out of range
+2022-06-18 11:04:52.935076 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-18 11:05:13.851186 load_game_rules colored_cell: no-numbers found
+2022-06-18 11:05:13.851282 load_game_rules colored_cell: '=' absent
+2022-06-18 11:05:13.851391 load_game_rules colored_cell: value out of range
+2022-06-18 11:05:13.851407 load_game_rules colored_cell: value out of range
+2022-06-18 11:05:13.851457 load_game_rules colored_cell: value out of range
+2022-06-18 11:05:13.853159 load_game_rules tn_directs -['9'] : value out of range
+2022-06-18 11:05:13.853404 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-18 11:05:25.247738 load_game_rules colored_cell: no-numbers found
+2022-06-18 11:05:25.247819 load_game_rules colored_cell: '=' absent
+2022-06-18 11:05:25.248182 load_game_rules colored_cell: value out of range
+2022-06-18 11:05:25.248218 load_game_rules colored_cell: value out of range
+2022-06-18 11:05:25.248273 load_game_rules colored_cell: value out of range
+2022-06-18 11:05:25.249484 load_game_rules tn_directs -['9'] : value out of range
+2022-06-18 11:05:25.249699 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-18 11:05:38.673806 load_game_rules colored_cell: no-numbers found
+2022-06-18 11:05:38.673832 load_game_rules colored_cell: '=' absent
+2022-06-18 11:05:38.673881 load_game_rules colored_cell: value out of range
+2022-06-18 11:05:38.673888 load_game_rules colored_cell: value out of range
+2022-06-18 11:05:38.673914 load_game_rules colored_cell: value out of range
+2022-06-18 11:05:38.675031 load_game_rules tn_directs -['9'] : value out of range
+2022-06-18 11:05:38.675261 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-18 11:05:48.724098 load_game_rules colored_cell: no-numbers found
+2022-06-18 11:05:48.724128 load_game_rules colored_cell: '=' absent
+2022-06-18 11:05:48.724179 load_game_rules colored_cell: value out of range
+2022-06-18 11:05:48.724186 load_game_rules colored_cell: value out of range
+2022-06-18 11:05:48.724212 load_game_rules colored_cell: value out of range
+2022-06-18 11:05:48.725355 load_game_rules tn_directs -['9'] : value out of range
+2022-06-18 11:05:48.725606 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-18 11:11:23.666883 load_game_rules colored_cell: no-numbers found
+2022-06-18 11:11:23.666914 load_game_rules colored_cell: '=' absent
+2022-06-18 11:11:23.666961 load_game_rules colored_cell: value out of range
+2022-06-18 11:11:23.666967 load_game_rules colored_cell: value out of range
+2022-06-18 11:11:23.666991 load_game_rules colored_cell: value out of range
+2022-06-18 11:11:23.668208 load_game_rules tn_directs -['9'] : value out of range
+2022-06-18 11:11:23.668484 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-18 11:11:31.022253 load_game_rules colored_cell: no-numbers found
+2022-06-18 11:11:31.022280 load_game_rules colored_cell: '=' absent
+2022-06-18 11:11:31.022328 load_game_rules colored_cell: value out of range
+2022-06-18 11:11:31.022335 load_game_rules colored_cell: value out of range
+2022-06-18 11:11:31.022361 load_game_rules colored_cell: value out of range
+2022-06-18 11:11:31.023572 load_game_rules tn_directs -['9'] : value out of range
+2022-06-18 11:11:31.023797 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-18 11:11:35.721693 load_game_rules colored_cell: no-numbers found
+2022-06-18 11:11:35.721725 load_game_rules colored_cell: '=' absent
+2022-06-18 11:11:35.721777 load_game_rules colored_cell: value out of range
+2022-06-18 11:11:35.721784 load_game_rules colored_cell: value out of range
+2022-06-18 11:11:35.721810 load_game_rules colored_cell: value out of range
+2022-06-18 11:11:35.723087 load_game_rules tn_directs -['9'] : value out of range
+2022-06-18 11:11:35.723362 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-18 11:16:32.310457 log log closed correctly
+2022-06-18 11:16:38.343161 log new session created
+2022-06-18 11:16:53.545336 log new session created
+2022-06-18 11:17:01.190120 load_game_rules colored_cell: no-numbers found
+2022-06-18 11:17:01.190205 load_game_rules colored_cell: '=' absent
+2022-06-18 11:17:01.190328 load_game_rules colored_cell: value out of range
+2022-06-18 11:17:01.190341 load_game_rules colored_cell: value out of range
+2022-06-18 11:17:01.190383 load_game_rules colored_cell: value out of range
+2022-06-18 11:17:01.192745 load_game_rules tn_directs -['9'] : value out of range
+2022-06-18 11:17:01.193041 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-18 11:17:15.519264 load_game_rules colored_cell: no-numbers found
+2022-06-18 11:17:15.519288 load_game_rules colored_cell: '=' absent
+2022-06-18 11:17:15.519337 load_game_rules colored_cell: value out of range
+2022-06-18 11:17:15.519344 load_game_rules colored_cell: value out of range
+2022-06-18 11:17:15.519369 load_game_rules colored_cell: value out of range
+2022-06-18 11:17:15.520514 load_game_rules tn_directs -['9'] : value out of range
+2022-06-18 11:17:15.520737 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-18 11:17:22.295065 load_game_rules colored_cell: no-numbers found
+2022-06-18 11:17:22.295091 load_game_rules colored_cell: '=' absent
+2022-06-18 11:17:22.295136 load_game_rules colored_cell: value out of range
+2022-06-18 11:17:22.295142 load_game_rules colored_cell: value out of range
+2022-06-18 11:17:22.295166 load_game_rules colored_cell: value out of range
+2022-06-18 11:17:22.296352 load_game_rules tn_directs -['9'] : value out of range
+2022-06-18 11:17:22.296594 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-18 11:17:44.065713 load_game_rules colored_cell: no-numbers found
+2022-06-18 11:17:44.065762 load_game_rules colored_cell: '=' absent
+2022-06-18 11:17:44.065825 load_game_rules colored_cell: value out of range
+2022-06-18 11:17:44.065835 load_game_rules colored_cell: value out of range
+2022-06-18 11:17:44.065868 load_game_rules colored_cell: value out of range
+2022-06-18 11:17:44.067093 load_game_rules tn_directs -['9'] : value out of range
+2022-06-18 11:17:44.067335 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-18 11:17:56.960496 load_game_rules colored_cell: no-numbers found
+2022-06-18 11:17:56.960523 load_game_rules colored_cell: '=' absent
+2022-06-18 11:17:56.960573 load_game_rules colored_cell: value out of range
+2022-06-18 11:17:56.960579 load_game_rules colored_cell: value out of range
+2022-06-18 11:17:56.960606 load_game_rules colored_cell: value out of range
+2022-06-18 11:17:56.962465 load_game_rules tn_directs -['9'] : value out of range
+2022-06-18 11:17:56.963035 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-18 11:17:59.778711 log log closed correctly
+2022-06-18 11:25:24.120454 log new session created
+2022-06-18 11:25:36.027971 load_game_rules colored_cell: no-numbers found
+2022-06-18 11:25:36.028074 load_game_rules colored_cell: '=' absent
+2022-06-18 11:25:36.028200 load_game_rules colored_cell: value out of range
+2022-06-18 11:25:36.028222 load_game_rules colored_cell: value out of range
+2022-06-18 11:25:36.028278 load_game_rules colored_cell: value out of range
+2022-06-18 11:25:36.031373 load_game_rules tn_directs -['9'] : value out of range
+2022-06-18 11:25:36.031638 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-18 11:25:43.125274 load_game_rules colored_cell: no-numbers found
+2022-06-18 11:25:43.125297 load_game_rules colored_cell: '=' absent
+2022-06-18 11:25:43.125344 load_game_rules colored_cell: value out of range
+2022-06-18 11:25:43.125350 load_game_rules colored_cell: value out of range
+2022-06-18 11:25:43.125374 load_game_rules colored_cell: value out of range
+2022-06-18 11:25:43.126901 load_game_rules tn_directs -['9'] : value out of range
+2022-06-18 11:25:43.127321 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-06-18 11:25:50.903301 log log closed correctly
+2022-07-10 16:34:37.944051 log new session created
+2022-07-10 16:35:14.488526 load_game_rules colored_cell: no-numbers found
+2022-07-10 16:35:14.488561 load_game_rules colored_cell: '=' absent
+2022-07-10 16:35:14.488608 load_game_rules colored_cell: value out of range
+2022-07-10 16:35:14.488615 load_game_rules colored_cell: value out of range
+2022-07-10 16:35:14.488637 load_game_rules colored_cell: value out of range
+2022-07-10 16:35:14.489682 load_game_rules tn_directs -['9'] : value out of range
+2022-07-10 16:35:14.489892 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-07-10 16:35:43.233316 log log closed correctly
+2022-07-10 16:56:41.478108 log new session created
+2022-07-10 16:57:07.537355 load_game_rules colored_cell: no-numbers found
+2022-07-10 16:57:07.537376 load_game_rules colored_cell: '=' absent
+2022-07-10 16:57:07.537418 load_game_rules colored_cell: value out of range
+2022-07-10 16:57:07.537424 load_game_rules colored_cell: value out of range
+2022-07-10 16:57:07.537443 load_game_rules colored_cell: value out of range
+2022-07-10 16:57:07.538291 load_game_rules tn_directs -['9'] : value out of range
+2022-07-10 16:57:07.538457 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-07-10 16:57:14.326100 log log closed correctly
+2023-01-02 15:17:44.658170 log new session created
+2023-01-02 15:18:27.422561 log log closed correctly
+2023-01-02 15:18:57.053862 log new session created
+2023-01-02 15:21:46.472782 log log closed correctly
+2023-01-02 15:21:55.327807 log new session created
+2023-01-02 15:22:27.147778 log log closed correctly
+2023-01-02 15:22:30.312923 log new session created
+2023-01-02 15:24:03.329510 log log closed correctly
+2023-01-02 15:42:04.118464 log new session created
+2023-01-02 15:42:28.119621 load_game_rules colored_cell: no-numbers found
+2023-01-02 15:42:28.119645 load_game_rules colored_cell: '=' absent
+2023-01-02 15:42:28.119695 load_game_rules colored_cell: value out of range
+2023-01-02 15:42:28.119701 load_game_rules colored_cell: value out of range
+2023-01-02 15:42:28.119727 load_game_rules colored_cell: value out of range
+2023-01-02 15:42:28.121539 load_game_rules tn_directs -['9'] : value out of range
+2023-01-02 15:42:28.121752 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2023-01-02 15:43:43.972087 log log closed correctly
+2023-01-02 15:43:47.214847 log new session created
+2023-01-02 15:43:56.912850 load_game_rules colored_cell: no-numbers found
+2023-01-02 15:43:56.912873 load_game_rules colored_cell: '=' absent
+2023-01-02 15:43:56.912923 load_game_rules colored_cell: value out of range
+2023-01-02 15:43:56.912930 load_game_rules colored_cell: value out of range
+2023-01-02 15:43:56.912955 load_game_rules colored_cell: value out of range
+2023-01-02 15:43:56.914027 load_game_rules tn_directs -['9'] : value out of range
+2023-01-02 15:43:56.914234 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2023-01-02 16:03:19.848899 log log closed correctly
+2023-01-02 16:03:25.384792 log new session created
+2023-01-02 16:04:12.796112 log log closed correctly
+2023-01-02 16:04:16.005749 log new session created
+2023-01-02 16:05:20.567760 log log closed correctly
+2023-01-02 16:05:38.425932 log new session created
+2023-01-02 16:05:57.288573 log log closed correctly
+2023-01-02 16:10:47.133598 log new session created
+2023-01-02 16:10:59.016357 log log closed correctly
+2023-01-02 16:11:10.114485 log new session created
+2023-01-02 16:11:21.827709 log log closed correctly
+2023-01-03 17:07:30.734816 log new session created
+2023-01-03 17:08:08.368850 log log closed correctly
+2023-01-09 20:29:56.822584 log new session created
+2023-01-09 20:30:04.954369 log log closed correctly
+2023-01-09 20:30:18.815361 log new session created
+2023-01-09 20:30:25.655129 log log closed correctly
+2023-01-09 20:31:14.712201 log new session created
+2023-01-09 20:31:20.686366 log log closed correctly
+2023-01-09 20:31:49.825558 log new session created
+2023-01-09 20:32:17.128157 log log closed correctly
+2023-01-10 19:15:22.019607 log new session created
+2023-01-10 19:15:40.090464 log log closed correctly
+2023-01-15 18:15:07.327938 log new session created
+2023-01-15 18:15:49.966818 load_game_rules colored_cell: no-numbers found
+2023-01-15 18:15:49.966845 load_game_rules colored_cell: '=' absent
+2023-01-15 18:15:49.966895 load_game_rules colored_cell: value out of range
+2023-01-15 18:15:49.966901 load_game_rules colored_cell: value out of range
+2023-01-15 18:15:49.966925 load_game_rules colored_cell: value out of range
+2023-01-15 18:15:49.968007 load_game_rules tn_directs -['9'] : value out of range
+2023-01-15 18:15:49.968216 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2023-01-15 18:16:12.004881 log log closed correctly
+2023-01-15 18:17:04.342212 log new session created
+2023-01-15 18:20:32.483593 log log closed correctly
+2023-01-18 18:34:06.269035 log new session created
+2023-01-18 18:34:36.108702 log log closed correctly
+2023-01-18 18:51:56.315882 log new session created
+2023-01-18 18:53:28.271456 log new session created
+2023-01-18 18:53:35.153900 load_game_rules colored_cell: no-numbers found
+2023-01-18 18:53:35.153941 load_game_rules colored_cell: '=' absent
+2023-01-18 18:53:35.154018 load_game_rules colored_cell: value out of range
+2023-01-18 18:53:35.154029 load_game_rules colored_cell: value out of range
+2023-01-18 18:53:35.154066 load_game_rules colored_cell: value out of range
+2023-01-18 18:53:35.156231 load_game_rules tn_directs -['9'] : value out of range
+2023-01-18 18:53:35.156454 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2023-01-18 18:54:04.190671 log log closed correctly
+2025-11-11 23:45:20.513961 log new session created
+2025-11-11 23:45:26.391224 log log closed correctly
